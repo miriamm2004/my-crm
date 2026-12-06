@@ -1,6 +1,6 @@
 # Lumora Skin · CRM
 
-**Live app:** `https://YOUR-PROJECT.vercel.app` · **Data model:** [docs/data-model.md](docs/data-model.md) · **Activation plan:** [docs/activation-plan.md](docs/activation-plan.md) · **AI log:** [docs/ai-log.md](docs/ai-log.md)
+**Live app:** https://my-crm-seven-jade.vercel.app · **Data model:** [docs/data-model.md](docs/data-model.md) · **Activation plan:** [docs/activation-plan.md](docs/activation-plan.md) · **AI log:** [docs/ai-log.md](docs/ai-log.md)
 
 > Lumora Skin is a fictional business. Every name, email and phone number in this repository is invented.
 
