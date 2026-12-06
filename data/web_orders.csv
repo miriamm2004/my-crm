@@ -1,0 +1,436 @@
+order_id,customer_name,email,phone,shipping_city,ordered_at,sku,product_name,amount_eur,marketing_optin
+W-10001, Alba  Navarro ,ALBA.NAVARRO@CORREO.EXAMPLE,798 79 73 09,Madrid,2025-04-30,MSK-01,Green Clay Mask 75ml,24.90,Yes
+W-10002,ALBA NAVARRO,alba.navarro@example.org,+34 798 797 309,Madrid,2025-07-20,MOI-01,Barrier Repair Moisturiser 50ml,27.90,1
+W-10003,Nuria Calvo,nuria.calvo88@mail.example,736-455-681,Madrid,2024-11-02,SER-01,Vitamin C Serum 30ml,34.90,1
+W-10004,Nuria Calvo,nuria.calvo88@mail.example,+34 736 455 681,Madrid,2025-02-06,SPF-01,Daily Fluid SPF50 50ml,22.90,1
+W-10005,Nerea Castro,nerea.castro19@correo.example,(+34) 705 57 61 69,Valencia,2026-04-15,SPF-01,Daily Fluid SPF50 50ml,22.90,yes
+W-10006,Alba Serrano,alba.serrano68@example.net,0034797880932,Zaragoza,2026-09-06,SER-01,Vitamin C Serum 30ml,34.90,no
+W-10007,Álvaro Sánchez,alvaro.sanchez62@example.org,677848648,Bilbao,2025-09-24,SER-02,Niacinamide 10% Serum 30ml,29.90,true
+W-10008,Jorge Herrera,jorge.herrera38@example.net,,Sevilla,2024-06-23,CLN-01,Gentle Gel Cleanser 150ml,19.90,yes
+W-10009,Mónica Ortega,monica.ortega@correo.example,645717847,Zaragoza,2025-08-02,CLN-01,Gentle Gel Cleanser 150ml,19.90,N
+W-10010,Víctor Lozano,victor.lozano@example.net,751 36 27 01,Zaragoza,2025-04-28,MOI-01,Barrier Repair Moisturiser 50ml,27.90,yes
+W-10011,Víctor Lozano,victor.lozano@example.net,751362701,Zaragoza,2025-08-08,SER-02,Niacinamide 10% Serum 30ml,29.90,true
+W-10012,Rebeca Castro,rebeca.castro@example.org,619-084-520,Madrid,2024-06-15,SER-01,Vitamin C Serum 30ml,34.90,
+W-10013,Rebeca Castro,rebeca.castro@example.org,619-084-520,Madrid,2024-08-14,MSK-01,Green Clay Mask 75ml,24.90,Yes
+W-10014,Olga Prieto,olga.prieto@example.org,,Zaragoza,2025-04-02,MOI-01,Barrier Repair Moisturiser 50ml,27.90,N
+W-10015,Olga Prieto,olga.prieto@example.org,0034679298416,Zaragoza,2025-06-14,SER-02,Niacinamide 10% Serum 30ml,29.90,false
+W-10016,Marcos Méndez,marcos.mendez@mail.example,0034683601610,Valencia,2025-09-08,CLN-01,Gentle Gel Cleanser 150ml,19.90,true
+W-10017,Marcos Méndez,marcos.mendez@mail.example,,Valencia,2025-11-05,SPF-01,Daily Fluid SPF50 50ml,22.90,yes
+W-10018,Óscar Fernández,oscar.fernandez@example.net,775177992,Madrid,2026-09-29,SPF-01,Daily Fluid SPF50 50ml,22.90,false
+W-10019, Ainhoa  Díaz , ainhoa.diaz@mail.example,618-603-208,Bilbao,2024-09-11,MOI-01,Barrier Repair Moisturiser 50ml,27.90,Yes
+W-10019, Ainhoa  Díaz , ainhoa.diaz@mail.example,618-603-208,Bilbao,2024-09-11,MOI-01,Barrier Repair Moisturiser 50ml,27.90,Yes
+W-10020,AINHOA DÍAZ,ainhoa.diaz@example.com  ,+34 618 603 208,Bilbao,2024-10-18,ACC-01,Konjac Sponge,8.50,yes
+W-10021,Rubén Medina,ruben.medina87@example.com,+34 683 822 264,Barcelona,2026-08-14,MSK-01,Green Clay Mask 75ml,24.90,yes
+W-10022,LORENA LEÓN,lorena.leon24@example.net,647764725,Madrid,2024-02-03,MOI-01,Barrier Repair Moisturiser 50ml,27.90,true
+W-10023,LORENA LEON,Lorena.leon24@example.net,0034647764725,Madrid,2024-04-22,MSK-01,Green Clay Mask 75ml,24.90,1
+W-10023,LORENA LEON,Lorena.leon24@example.net,0034647764725,Madrid,2024-04-22,MSK-01,Green Clay Mask 75ml,24.90,1
+W-10024,Eva Pérez,eva.perez@example.org,+34 601 756 820,Barcelona,2024-12-11,CLN-01,Gentle Gel Cleanser 150ml,19.90,false
+W-10025,Andrea Ortiz,andrea.ortiz92@example.net,0034694948214,Barcelona,2025-06-20,MOI-01,Barrier Repair Moisturiser 50ml,27.90,true
+W-10026,Andrea Ortiz,andrea.ortiz92@example.net,(+34) 694 94 82 14,Barcelona,2025-08-14,MSK-01,Green Clay Mask 75ml,24.90,true
+W-10027,Laura Sánchez,laura.sanchez@example.org,685491452,Madrid,2025-11-23,MOI-01,Barrier Repair Moisturiser 50ml,27.90,Yes
+W-10028,Laura Sánchez,laura.sanchez@example.org,,Madrid,2025-12-26,SPF-01,Daily Fluid SPF50 50ml,22.90,yes
+W-10029,PAULA GARCÍA,paula.garcia@example.net,700-130-411,Bilbao,2025-07-23,ACC-01,Konjac Sponge,8.50,Y
+W-10030,Raúl Domínguez,,(+34) 665 93 97 61,Valencia,2026-06-20,KIT-01,Discovery Kit (5 minis),39.00,
+W-10031,Raúl Domínguez,raul.dominguez@correo.example,665 93 97 61,Valencia,2026-10-04,SER-02,Niacinamide 10% Serum 30ml,29.90,
+W-10032,SERGIO ALVAREZ,sergio.alvarez46@example.com,(+34) 704 54 14 65,Sevilla,2025-08-17,MOI-01,Barrier Repair Moisturiser 50ml,27.90,1
+W-10033,Sergio Álvarez,Sergio.alvarez46@example.com,+34 704 541 465,Sevilla,2025-11-01,MOI-01,Barrier Repair Moisturiser 50ml,27.90,yes
+W-10034,Leire Torres,leire.torres@example.com,+34 691 102 859,Barcelona,2025-08-22,MSK-01,Green Clay Mask 75ml,24.90,true
+W-10035,Silvia Marín,silvia.marin50@mail.example,663228088,Madrid,2026-09-16,SER-01,Vitamin C Serum 30ml,34.90,no
+W-10036,Marcos Martín,marcos.martin36@correo.example,,Barcelona,2024-02-15,SPF-01,Daily Fluid SPF50 50ml,22.90,no
+W-10037,Marcos Martín,marcos.martin36@correo.example,764 52 91 28,Barcelona,2024-05-26,SER-01,Vitamin C Serum 30ml,34.90,N
+W-10038,Mario Álvarez,mario.alvarez@example.net,603 70 38 26,Valencia,2024-01-08,CLN-01,Gentle Gel Cleanser 150ml,19.90,no
+W-10039,Mario Álvarez,mario.alvarez@example.net,0034603703826,Valencia,2024-03-07,SER-01,Vitamin C Serum 30ml,34.90,no
+W-10040,Nerea Gallego,nerea.gallego26@example.net,0034777879432,Barcelona,2026-10-28,ACC-01,Konjac Sponge,8.50,Y
+W-10041,Teresa García,teresa.garcia@correo.example,(+34) 702 14 58 42,Sevilla,2026-04-16,SER-02,Niacinamide 10% Serum 30ml,29.90,1
+W-10042,Teresa García,teresa.garcia@correo.example,+34 702 145 842,Sevilla,2026-06-28,SPF-01,Daily Fluid SPF50 50ml,22.90,true
+W-10043,Leire Díaz,leire.diaz@mail.example,0034788281126,Valencia,2026-07-12,SER-02,Niacinamide 10% Serum 30ml,29.90,1
+W-10044,Noelia Gutiérrez,,644845263,Madrid,2024-01-31,SER-01,Vitamin C Serum 30ml,34.90,Yes
+W-10045, Noelia  Gutiérrez ,noelia.gutierrez@example.org,644845263,Madrid,2024-05-10,MOI-01,Barrier Repair Moisturiser 50ml,27.90,true
+W-10046,Noelia Gutiérrez,noelia.gutierrez@example.org,644-845-263,Madrid,2024-07-23,SPF-01,Daily Fluid SPF50 50ml,22.90,1
+W-10047,JAVIER MORALES,javier.morales99@correo.example,(+34) 680 25 82 20,Bilbao,2024-08-11,SPF-01,Daily Fluid SPF50 50ml,22.90,N
+W-10048,Javier Morales,javier.morales@example.org,0034680258220,Bilbao,2024-11-24,MSK-01,Green Clay Mask 75ml,24.90,0
+W-10049,Álvaro Herrera,alvaro.herrera@example.com,743 82 99 32,Madrid,2026-11-09,KIT-01,Discovery Kit (5 minis),39.00,1
+W-10050,TERESA SÁNCHEZ,TERESA.SANCHEZ79@EXAMPLE.NET,+34 657 718 835,Madrid,2026-07-22,SPF-01,Daily Fluid SPF50 50ml,22.90,no
+W-10051,TERESA SANCHEZ,teresa.sanchez83@example.com,657718835,Madrid,2026-10-04,KIT-01,Discovery Kit (5 minis),39.00,N
+W-10052,Andrea Martínez,andrea.martinez@example.com,744325688,Madrid,2026-11-02,SER-01,Vitamin C Serum 30ml,34.90,N
+W-10053, Diego  Garrido ,Diego.garrido23@example.org,,Zaragoza,2026-11-03,CLN-01,Gentle Gel Cleanser 150ml,19.90,Yes
+W-10054,Álvaro Guerrero,alvaro.guerrero43@example.com,+34 747 428 435,Madrid,2024-06-11,SER-01,Vitamin C Serum 30ml,34.90,false
+W-10055,Álvaro Guerrero,alvaro.guerrero43@example.com,0034747428435,Madrid,2024-08-11,CLN-01,Gentle Gel Cleanser 150ml,19.90,0
+W-10056, Óscar  Pérez , oscar.perez59@mail.example,708 56 51 78,Barcelona,2026-03-08,SPF-01,Daily Fluid SPF50 50ml,22.90,0
+W-10057,Óscar Pérez,oscar.perez59@mail.example,708565178,Barcelona,2026-06-02,SER-02,Niacinamide 10% Serum 30ml,29.90,no
+W-10058,Silvia Domínguez,silvia.dominguez52@example.org,,Valencia,2025-05-17,MSK-01,Green Clay Mask 75ml,24.90,1
+W-10059,Patricia García,patricia.garcia@example.com,(+34) 750 37 84 95,Madrid,2025-09-21,SPF-01,Daily Fluid SPF50 50ml,22.90,N
+W-10060, Patricia  García , patricia.garcia@example.com,,Madrid,2025-11-03,CLN-01,Gentle Gel Cleanser 150ml,19.90,0
+W-10061,Adrián Hernández,adrian.hernandez@example.org,737392419,Madrid,2025-06-03,ACC-01,Konjac Sponge,8.50,
+W-10062,Adrián Hernández,adrian.hernandez@example.org,,Madrid,2025-08-21,SPF-01,Daily Fluid SPF50 50ml,22.90,true
+W-10062,Adrián Hernández,adrian.hernandez@example.org,,Madrid,2025-08-21,SPF-01,Daily Fluid SPF50 50ml,22.90,true
+W-10063,adrian hernandez,ADRIAN.HERNANDEZ@EXAMPLE.ORG,737392419,Madrid,2025-10-01,CLN-01,Gentle Gel Cleanser 150ml,19.90,Yes
+W-10064,Adrián Hernández,adrian.hernandez@example.org,737392419,Madrid,2025-12-06,CLN-01,Gentle Gel Cleanser 150ml,19.90,yes
+W-10065,Sergio Marín,sergio.marin35@mail.example,628837555,Madrid,2024-01-28,SPF-01,Daily Fluid SPF50 50ml,22.90,yes
+W-10066,Pilar Álvarez,pilar.alvarez@example.net,(+34) 672 07 54 73,Zaragoza,2025-04-22,MSK-01,Green Clay Mask 75ml,24.90,Yes
+W-10067,Pilar Álvarez,pilar.alvarez@example.net,672-075-473,Zaragoza,2025-06-13,MOI-01,Barrier Repair Moisturiser 50ml,27.90,true
+W-10068,Celia Gallego,celia.gallego75@example.com,718-847-918,Sevilla,2026-11-01,MSK-01,Green Clay Mask 75ml,24.90,Y
+W-10069, Beatriz  Suárez ,BEATRIZ.SUAREZ@EXAMPLE.NET,618 24 88 61,Valencia,2026-11-02,CLN-01,Gentle Gel Cleanser 150ml,19.90,yes
+W-10070,Lucía Molina,,(+34) 683 47 28 55,Barcelona,2026-03-02,ACC-01,Konjac Sponge,8.50,no
+W-10071,Lucía Molina,lucia.molina66@correo.example,683472855,Barcelona,2026-04-21,SPF-01,Daily Fluid SPF50 50ml,22.90,false
+W-10072,Lucía Molina,lucia.molina66@correo.example,683472855,Barcelona,2026-06-01,MOI-01,Barrier Repair Moisturiser 50ml,27.90,no
+W-10073,Lucía Molina,lucia.molina66@correo.example,0034683472855,Barcelona,2026-07-17,SER-02,Niacinamide 10% Serum 30ml,29.90,N
+W-10074,daniel lozano, daniel.lozano71@example.org,+34 629 004 422,Barcelona,2025-01-05,MOI-01,Barrier Repair Moisturiser 50ml,27.90,true
+W-10074,daniel lozano, daniel.lozano71@example.org,+34 629 004 422,Barcelona,2025-01-05,MOI-01,Barrier Repair Moisturiser 50ml,27.90,true
+W-10075,Daniel Lozano,daniel.lozano71@example.org,629004422,Barcelona,2025-03-27,SPF-01,Daily Fluid SPF50 50ml,22.90,true
+W-10076,Adrián Domínguez,,+34 626 978 043,Madrid,2026-08-18,SER-02,Niacinamide 10% Serum 30ml,29.90,N
+W-10077,Adrián Domínguez,adrian.dominguez24@example.com,626-978-043,Madrid,2026-09-21,MOI-01,Barrier Repair Moisturiser 50ml,27.90,false
+W-10078,leire martinez,,+34 652 807 001,Málaga,2024-10-12,MOI-01,Barrier Repair Moisturiser 50ml,27.90,true
+W-10079,652807001,leire.martinez@mail.example,,Málaga,2024-12-24,CLN-01,Gentle Gel Cleanser 150ml,19.90,Yes
+W-10080,Leire Martínez,leire.martinez@mail.example,(+34) 652 80 70 01,Málaga,2025-02-11,SER-01,Vitamin C Serum 30ml,34.90,Yes
+W-10080,Leire Martínez,leire.martinez@mail.example,(+34) 652 80 70 01,Málaga,2025-02-11,SER-01,Vitamin C Serum 30ml,34.90,Yes
+W-10081,Leire Martínez,leire.martinez@mail.example,+34 652 807 001,Málaga,2025-03-14,MOI-01,Barrier Repair Moisturiser 50ml,27.90,true
+W-10082,Leire Martínez,leire.martinez@mail.example,+34 652 807 001,Málaga,2025-05-26,CLN-01,Gentle Gel Cleanser 150ml,19.90,true
+W-10083,Raúl Santos,raul.santos4@example.org,+34 616 632 337,Barcelona,2025-05-21,KIT-01,Discovery Kit (5 minis),39.00,true
+W-10084,Raúl Santos,raul.santos4@example.org,616632337,Barcelona,2025-08-27,MOI-01,Barrier Repair Moisturiser 50ml,27.90,true
+W-10085,LAURA CASTRO,laura.castro@mail.example,734-789-713,Bilbao,2026-02-23,SPF-01,Daily Fluid SPF50 50ml,22.90,0
+W-10085,LAURA CASTRO,laura.castro@mail.example,734-789-713,Bilbao,2026-02-23,SPF-01,Daily Fluid SPF50 50ml,22.90,0
+W-10086, Rubén  Martínez ,ruben.martinez@correo.example,+34 612 363 608,Sevilla,2025-09-05,SPF-01,Daily Fluid SPF50 50ml,22.90,Yes
+W-10087,Rubén Martínez,RUBEN.MARTINEZ@CORREO.EXAMPLE,612-363-608,Sevilla,2025-10-09,SER-01,Vitamin C Serum 30ml,34.90,yes
+W-10088,Nuria Guerrero,nuria.guerrero62@correo.example,(+34) 745 72 12 83,Sevilla,2024-05-14,ACC-01,Konjac Sponge,8.50,no
+W-10089,Nuria Guerrero,nuria.guerrero62@correo.example,,Sevilla,2024-07-29,MSK-01,Green Clay Mask 75ml,24.90,
+W-10090,Rocío Sanz,rocio.sanz@correo.example,0034741775888,Madrid,2026-10-31,CLN-01,Gentle Gel Cleanser 150ml,19.90,Y
+W-10091,Nuria González,nuria.gonzalez@example.com,0034791697978,Madrid,2026-02-05,ACC-01,Konjac Sponge,8.50,Y
+W-10092,Nuria González,nuria.gonzalez@example.com,791697978,Madrid,2026-05-06,CLN-01,Gentle Gel Cleanser 150ml,19.90,Yes
+W-10093,Nuria González,nuria.gonzalez@example.com,791 69 79 78,Madrid,2026-07-30,SPF-01,Daily Fluid SPF50 50ml,22.90,yes
+W-10094,Nuria González,nuria.gonzalez@example.com,(+34) 791 69 79 78,Madrid,2026-09-27,SER-02,Niacinamide 10% Serum 30ml,29.90,
+W-10095,Beatriz Gómez,beatriz.gomez12@example.org,700-198-152,Madrid,2024-04-28,SER-01,Vitamin C Serum 30ml,34.90,no
+W-10096,Claudia Navarro,claudia.navarro@mail.example,(+34) 685 60 73 92,Málaga,2024-07-02,MSK-01,Green Clay Mask 75ml,24.90,N
+W-10097,Claudia Navarro,claudia.navarro@mail.example,685607392,Málaga,2024-09-23,SPF-01,Daily Fluid SPF50 50ml,22.90,0
+W-10098,Rebeca Morales,rebeca.morales3@mail.example,0034660872438,Sevilla,2024-03-18,SER-02,Niacinamide 10% Serum 30ml,29.90,Y
+W-10099,Rebeca Morales,rebeca.morales3@mail.example,660 87 24 38,Sevilla,2024-05-16,SER-01,Vitamin C Serum 30ml,34.90,Yes
+W-10100,Óscar Serrano,oscar.serrano67@example.org,+34 695 391 827,Madrid,2026-11-04,KIT-01,Discovery Kit (5 minis),39.00,Y
+W-10101,JORGE SÁNCHEZ,jorge.sanchez1@example.org,(+34) 604 28 45 14,Bilbao,2025-07-21,KIT-01,Discovery Kit (5 minis),39.00,false
+W-10102,Irene Santos,,657 80 37 04,Madrid,2024-08-31,CLN-01,Gentle Gel Cleanser 150ml,19.90,1
+W-10103,irene santos,irene.santos@correo.example,657 80 37 04,Madrid,2024-11-21,SER-02,Niacinamide 10% Serum 30ml,29.90,1
+W-10104,JAVIER LOPEZ,javier.lopez37@correo.example,+34 674 182 889,Barcelona,2025-04-05,SPF-01,Daily Fluid SPF50 50ml,22.90,no
+W-10105,Teresa Calvo,teresa.calvo@example.org,771300668,Madrid,2024-10-24,SER-01,Vitamin C Serum 30ml,34.90,
+W-10106,Teresa Calvo,teresa.calvo@example.org,+34 771 300 668,Madrid,2025-02-01,CLN-01,Gentle Gel Cleanser 150ml,19.90,1
+W-10107,Sergio Iglesias,sergio.iglesias22@correo.example,,Barcelona,2024-06-16,SER-02,Niacinamide 10% Serum 30ml,29.90,Y
+W-10108,Sergio Iglesias,sergio.iglesias22@correo.example,0034685642710,Barcelona,2024-10-02,CLN-01,Gentle Gel Cleanser 150ml,19.90,1
+W-10109,0034685642710,sergio.iglesias22@correo.example,,Barcelona,2024-11-09,SER-02,Niacinamide 10% Serum 30ml,29.90,true
+W-10110,Sergio Iglesias,sergio.iglesias22@correo.example,685642710,Barcelona,2025-01-12,MOI-01,Barrier Repair Moisturiser 50ml,27.90,1
+W-10111,Iván Cano,ivan.cano@correo.example,+34 672 527 812,Madrid,2025-04-24,KIT-01,Discovery Kit (5 minis),39.00,Yes
+W-10112,IVAN CANO,ivan.cano@mail.example,(+34) 672 52 78 12,Madrid,2025-06-09,SER-01,Vitamin C Serum 30ml,34.90,yes
+W-10113,Julia Castillo,julia.castillo@correo.example,785-190-431,Zaragoza,2025-05-14,SER-02,Niacinamide 10% Serum 30ml,29.90,no
+W-10114,Cristina Sanz,cristina.sanz69@example.com,652-791-372,Barcelona,2024-03-01,SPF-01,Daily Fluid SPF50 50ml,22.90,1
+W-10115,cristina sanz, cristina.sanz69@example.com,0034652791372,Barcelona,2024-04-24,SER-01,Vitamin C Serum 30ml,34.90,yes
+W-10116,Álvaro Morales,alvaro.morales1@correo.example,0034726407942,Madrid,2026-10-28,CLN-01,Gentle Gel Cleanser 150ml,19.90,false
+W-10117,Eva Marín,eva.marin42@mail.example,0034664774479,Madrid,2025-01-20,MSK-01,Green Clay Mask 75ml,24.90,yes
+W-10118,Nuria León,nuria.leon@example.com,633463521,Valencia,2024-08-09,SER-01,Vitamin C Serum 30ml,34.90,Y
+W-10119,Nuria León,nuria.leon@example.com,,Valencia,2024-11-04,MSK-01,Green Clay Mask 75ml,24.90,yes
+W-10120,Carmen Sanz,carmen.sanz@mail.example,+34 698 488 645,Valencia,2025-05-01,SER-02,Niacinamide 10% Serum 30ml,29.90,true
+W-10120,Carmen Sanz,carmen.sanz@mail.example,+34 698 488 645,Valencia,2025-05-01,SER-02,Niacinamide 10% Serum 30ml,29.90,true
+W-10121,Marta Ortega,marta.ortega80@example.org,+34 726 927 670,Valencia,2025-01-09,SER-01,Vitamin C Serum 30ml,34.90,Y
+W-10122,Marta Ortega,marta.ortega80@example.org,726927670,Valencia,2025-03-07,MOI-01,Barrier Repair Moisturiser 50ml,27.90,Y
+W-10123,Marta Ortega,,726-927-670,Valencia,2025-05-18,SER-02,Niacinamide 10% Serum 30ml,29.90,true
+W-10124,Marta Ortega,marta.ortega80@example.org,726-927-670,Valencia,2025-07-19,ACC-01,Konjac Sponge,8.50,Y
+W-10124,Marta Ortega,marta.ortega80@example.org,726-927-670,Valencia,2025-07-19,ACC-01,Konjac Sponge,8.50,Y
+W-10125,Iván González,ivan.gonzalez@mail.example,688498556,Valencia,2026-08-15,MSK-01,Green Clay Mask 75ml,24.90,N
+W-10126,maria ramirez,maria.ramirez47@example.org  ,750133279,Bilbao,2025-03-23,MSK-01,Green Clay Mask 75ml,24.90,N
+W-10127,MARÍA RAMÍREZ,MARIA.RAMIREZ64@EXAMPLE.NET,+34 750 133 279,Bilbao,2025-06-14,CLN-01,Gentle Gel Cleanser 150ml,19.90,0
+W-10128,Mario Jiménez,mario.jimenez@example.net,681 11 36 17,Bilbao,2026-07-22,SPF-01,Daily Fluid SPF50 50ml,22.90,yes
+W-10129,Mario Jiménez,,+34 681 113 617,Bilbao,2026-09-16,SER-02,Niacinamide 10% Serum 30ml,29.90,true
+W-10130,Pablo Delgado,pablo.delgado42@example.net,611-527-611,Madrid,2024-06-17,CLN-01,Gentle Gel Cleanser 150ml,19.90,Y
+W-10131,Pablo Delgado,pablo.delgado42@example.net,611-527-611,Madrid,2024-09-20,MOI-01,Barrier Repair Moisturiser 50ml,27.90,true
+W-10132,TERESA TORRES,teresa.torres45@example.org,+34 677 186 210,Barcelona,2024-04-20,MOI-01,Barrier Repair Moisturiser 50ml,27.90,0
+W-10133,Paula Blanco,paula.blanco61@example.net,+34 606 261 488,Zaragoza,2025-10-19,SPF-01,Daily Fluid SPF50 50ml,22.90,Yes
+W-10134,Valeria Domínguez,valeria.dominguez19@correo.example,746-135-161,Barcelona,2024-07-24,CLN-01,Gentle Gel Cleanser 150ml,19.90,
+W-10135,Valeria Domínguez,valeria.dominguez19@correo.example,746135161,Barcelona,2024-10-13,ACC-01,Konjac Sponge,8.50,yes
+W-10136,Noelia Navarro,noelia.navarro@correo.example,+34 739 828 640,Bilbao,2026-11-11,SPF-01,Daily Fluid SPF50 50ml,22.90,1
+W-10137,Noelia Delgado,noelia.delgado95@example.net,+34 697 258 444,Málaga,2026-06-22,ACC-01,Konjac Sponge,8.50,false
+W-10138,claudia garcia,claudia.garcia@example.net  ,0034715669796,Barcelona,2024-06-01,SER-01,Vitamin C Serum 30ml,34.90,yes
+W-10139,Mario Serrano,mario.serrano@correo.example,0034750565470,Málaga,2026-08-29,SPF-01,Daily Fluid SPF50 50ml,22.90,no
+W-10140,Mónica González,monica.gonzalez@example.net,615646440,Madrid,2026-10-31,SER-01,Vitamin C Serum 30ml,34.90,true
+W-10141,Martina López,martina.lopez91@example.net,+34 719 889 042,Barcelona,2025-10-18,MOI-01,Barrier Repair Moisturiser 50ml,27.90,false
+W-10142,Martina López,martina.lopez91@example.net,+34 719 889 042,Barcelona,2026-01-11,SER-02,Niacinamide 10% Serum 30ml,29.90,0
+W-10143,Sara Pérez,sara.perez@example.com,702780465,Madrid,2024-03-16,SPF-01,Daily Fluid SPF50 50ml,22.90,true
+W-10144,Sara Pérez,sara.perez@example.net,702780465,Madrid,2024-05-27,SPF-01,Daily Fluid SPF50 50ml,22.90,yes
+W-10144,Sara Pérez,sara.perez@example.net,702780465,Madrid,2024-05-27,SPF-01,Daily Fluid SPF50 50ml,22.90,yes
+W-10145,sara perez,sara.perez@example.com,(+34) 702 78 04 65,Madrid,2024-06-29,KIT-01,Discovery Kit (5 minis),39.00,true
+W-10146,Elena Rodríguez,elena.rodriguez35@correo.example,696017967,Bilbao,2024-10-06,SER-01,Vitamin C Serum 30ml,34.90,0
+W-10147,Elena Rodríguez,elena.rodriguez35@correo.example,0034696017967,Bilbao,2024-11-17,KIT-01,Discovery Kit (5 minis),39.00,N
+W-10148,Marcos García,marcos.garcia@example.com,663478923,Valencia,2026-09-10,CLN-01,Gentle Gel Cleanser 150ml,19.90,Yes
+W-10149,Marcos García,Marcos.garcia70@example.com,0034663478923,Valencia,2026-11-17,SPF-01,Daily Fluid SPF50 50ml,22.90,yes
+W-10150,RUBÉN CRUZ,ruben.cruz14@example.org,0034761561059,Valencia,2025-12-06,SER-01,Vitamin C Serum 30ml,34.90,Y
+W-10151,Rubén Cruz,ruben.cruz14@example.org,761561059,Valencia,2026-02-22,MSK-01,Green Clay Mask 75ml,24.90,1
+W-10152,Nerea Moreno,nerea.moreno12@example.net,0034681378522,Barcelona,2024-09-14,SER-02,Niacinamide 10% Serum 30ml,29.90,false
+W-10153,Nerea Álvarez,nerea.alvarez76@mail.example,733257192,Madrid,2024-01-13,SER-01,Vitamin C Serum 30ml,34.90,false
+W-10154,Jorge Cruz,jorge.cruz@example.net,0034647042476,Madrid,2026-10-26,SER-02,Niacinamide 10% Serum 30ml,29.90,
+W-10155,(+34) 675 44 20 14,cristina.perez@mail.example,,Barcelona,2025-10-22,SER-02,Niacinamide 10% Serum 30ml,29.90,no
+W-10156,Cristina Pérez,cristina.perez@mail.example,+34 675 442 014,Barcelona,2026-01-08,SPF-01,Daily Fluid SPF50 50ml,22.90,N
+W-10157,Elena Medina,elena.medina@example.com,653-051-478,Barcelona,2024-04-05,CLN-01,Gentle Gel Cleanser 150ml,19.90,1
+W-10158,Leire Guerrero,leire.guerrero87@correo.example,(+34) 776 05 53 84,Barcelona,2025-01-01,MSK-01,Green Clay Mask 75ml,24.90,0
+W-10159,Leire Guerrero,,776055384,Barcelona,2025-02-09,CLN-01,Gentle Gel Cleanser 150ml,19.90,N
+W-10160,Andrea Cruz,andrea.cruz@example.com,667 09 07 27,Sevilla,2026-05-26,CLN-01,Gentle Gel Cleanser 150ml,19.90,N
+W-10161,Andrea Cruz,andrea.cruz@example.com,667090727,Sevilla,2026-08-15,SER-01,Vitamin C Serum 30ml,34.90,0
+W-10162,Hugo Medina,hugo.medina@example.net,(+34) 636 33 43 70,Sevilla,2025-08-05,SER-02,Niacinamide 10% Serum 30ml,29.90,no
+W-10163,HUGO MEDINA,HUGO.MEDINA@EXAMPLE.NET,636 33 43 70,Sevilla,2025-09-18,SER-01,Vitamin C Serum 30ml,34.90,0
+W-10164, Iván  Delgado ,IVAN.DELGADO51@EXAMPLE.ORG,0034694246466,Zaragoza,2024-04-21,SER-01,Vitamin C Serum 30ml,34.90,0
+W-10165,Elena Martínez,elena.martinez48@example.org,745358134,Sevilla,2024-01-08,SPF-01,Daily Fluid SPF50 50ml,22.90,no
+W-10166,Mónica Ruiz,monica.ruiz@example.org,796-770-441,Barcelona,2026-04-28,KIT-01,Discovery Kit (5 minis),39.00,0
+W-10167,Mónica Ruiz,monica.ruiz@example.org,,Barcelona,2026-06-05,SER-01,Vitamin C Serum 30ml,34.90,0
+W-10168,Víctor Herrera,victor.herrera9@mail.example,0034756114108,Málaga,2026-07-30,SER-02,Niacinamide 10% Serum 30ml,29.90,yes
+W-10169,704294747,beatriz.cruz@example.net,,Valencia,2025-02-12,MOI-01,Barrier Repair Moisturiser 50ml,27.90,false
+W-10170,Óscar Ortiz,oscar.ortiz35@mail.example,,Madrid,2025-03-16,MOI-01,Barrier Repair Moisturiser 50ml,27.90,0
+W-10171,Óscar Ortiz,oscar.ortiz35@mail.example,(+34) 626 19 56 80,Madrid,2025-04-20,SER-02,Niacinamide 10% Serum 30ml,29.90,0
+W-10172,720 07 00 91,paula.rodriguez@example.com,,Madrid,2024-05-11,MSK-01,Green Clay Mask 75ml,24.90,Y
+W-10173,Paula Rodríguez,,+34 720 070 091,Madrid,2024-07-03,MOI-01,Barrier Repair Moisturiser 50ml,27.90,true
+W-10174,Elena Cano,elena.cano29@example.com,+34 770 304 887,Madrid,2024-03-05,SPF-01,Daily Fluid SPF50 50ml,22.90,true
+W-10175,Elena Cano,,770304887,Madrid,2024-05-28,SER-02,Niacinamide 10% Serum 30ml,29.90,true
+W-10176,adrian prieto, adrian.prieto@mail.example,(+34) 614 63 51 10,Madrid,2024-12-09,SPF-01,Daily Fluid SPF50 50ml,22.90,N
+W-10177,Adrián Prieto,adrian.prieto@mail.example,614635110,Madrid,2025-01-16,MSK-01,Green Clay Mask 75ml,24.90,false
+W-10178,Claudia Ortega,claudia.ortega@example.com,703-004-263,Barcelona,2025-11-30,ACC-01,Konjac Sponge,8.50,yes
+W-10179,Claudia Ortega,claudia.ortega@example.com,0034703004263,Barcelona,2026-03-03,SER-01,Vitamin C Serum 30ml,34.90,Y
+W-10180,Silvia Suárez,SILVIA.SUAREZ45@EXAMPLE.ORG,601-267-081,Madrid,2025-02-20,MOI-01,Barrier Repair Moisturiser 50ml,27.90,1
+W-10181,Silvia Suárez,silvia.suarez45@example.org,+34 601 267 081,Madrid,2025-05-18,SPF-01,Daily Fluid SPF50 50ml,22.90,true
+W-10182,Jorge Blanco,jorge.blanco44@mail.example,699-239-813,Zaragoza,2025-12-06,SER-01,Vitamin C Serum 30ml,34.90,yes
+W-10183,martina gallego,martina.gallego@example.com,0034715812999,Madrid,2024-11-21,SER-02,Niacinamide 10% Serum 30ml,29.90,1
+W-10184,Martina Gallego,martina.gallego@example.net,715 81 29 99,Madrid,2025-01-09,MOI-01,Barrier Repair Moisturiser 50ml,27.90,true
+W-10185,Teresa Fernández,teresa.fernandez44@example.net,785-066-351,Sevilla,2025-01-27,SER-02,Niacinamide 10% Serum 30ml,29.90,Yes
+W-10186,LORENA MENDEZ,lorena.mendez@example.net  ,734812417,Madrid,2025-12-23,CLN-01,Gentle Gel Cleanser 150ml,19.90,Y
+W-10186,LORENA MENDEZ,lorena.mendez@example.net  ,734812417,Madrid,2025-12-23,CLN-01,Gentle Gel Cleanser 150ml,19.90,Y
+W-10187,lorena mendez,LORENA.MENDEZ@EXAMPLE.NET,734812417,Madrid,2026-02-08,MOI-01,Barrier Repair Moisturiser 50ml,27.90,1
+W-10188,noelia moreno,NOELIA.MORENO20@CORREO.EXAMPLE,690920824,Bilbao,2024-11-19,MOI-01,Barrier Repair Moisturiser 50ml,27.90,
+W-10189, Lucía  Guerrero , lucia.guerrero21@correo.example,,Valencia,2025-08-27,SER-02,Niacinamide 10% Serum 30ml,29.90,N
+W-10190,Rebeca Garrido,rebeca.garrido16@example.net,+34 678 013 325,Málaga,2024-08-19,MOI-01,Barrier Repair Moisturiser 50ml,27.90,
+W-10191,0034782760821,rebeca.vazquez@example.org,,Bilbao,2024-12-21,KIT-01,Discovery Kit (5 minis),39.00,N
+W-10192,Rebeca Vázquez,rebeca.vazquez@example.org,+34 782 760 821,Bilbao,2025-02-20,ACC-01,Konjac Sponge,8.50,
+W-10192,Rebeca Vázquez,rebeca.vazquez@example.org,+34 782 760 821,Bilbao,2025-02-20,ACC-01,Konjac Sponge,8.50,
+W-10193,Pablo Sánchez,pablo.sanchez68@example.net,+34 707 002 238,Barcelona,2025-07-16,SPF-01,Daily Fluid SPF50 50ml,22.90,false
+W-10194,Ángela Sanz,angela.sanz29@example.org,746550135,Valencia,2026-05-27,CLN-01,Gentle Gel Cleanser 150ml,19.90,
+W-10195,Ángela Sanz,angela.sanz29@example.org,(+34) 746 55 01 35,Valencia,2026-08-10,SER-02,Niacinamide 10% Serum 30ml,29.90,N
+W-10196,Ángela Sanz,angela.sanz29@example.org,746550135,Valencia,2026-10-03,SPF-01,Daily Fluid SPF50 50ml,22.90,no
+W-10197,Diego Santos,diego.santos93@mail.example,671 12 43 35,Madrid,2026-11-04,SER-02,Niacinamide 10% Serum 30ml,29.90,1
+W-10198,Patricia Ortiz,patricia.ortiz72@mail.example,615 43 16 10,Sevilla,2026-10-30,SER-02,Niacinamide 10% Serum 30ml,29.90,no
+W-10199,Ana Ruiz,ana.ruiz14@example.net,605114829,Sevilla,2025-04-16,MOI-01,Barrier Repair Moisturiser 50ml,27.90,Yes
+W-10200,Ana Ruiz,ana.ruiz14@example.net,0034605114829,Sevilla,2025-07-25,CLN-01,Gentle Gel Cleanser 150ml,19.90,1
+W-10201,Jorge Ortega,jorge.ortega73@example.com,638613521,Barcelona,2026-08-08,SPF-01,Daily Fluid SPF50 50ml,22.90,0
+W-10202,MARTA DIAZ,marta.diaz69@mail.example  ,,Sevilla,2024-06-28,KIT-01,Discovery Kit (5 minis),39.00,
+W-10203,ADRIÁN NAVARRO,adrian.navarro@example.net,,Valencia,2026-03-13,MOI-01,Barrier Repair Moisturiser 50ml,27.90,true
+W-10204,Adrián Navarro,adrian.navarro@example.net,0034676412974,Valencia,2026-06-18,SPF-01,Daily Fluid SPF50 50ml,22.90,Yes
+W-10205,ÁNGELA GIL,Angela.gil96@mail.example,0034639360550,Madrid,2025-07-05,MOI-01,Barrier Repair Moisturiser 50ml,27.90,no
+W-10206,ÁNGELA GIL,,639360550,Madrid,2025-08-08,SER-02,Niacinamide 10% Serum 30ml,29.90,N
+W-10207,Ángela Vázquez,angela.vazquez53@example.com,764333879,Málaga,2024-02-25,KIT-01,Discovery Kit (5 minis),39.00,0
+W-10208,Leire Vidal,leire.vidal2@correo.example,744469403,Zaragoza,2025-08-27,SER-02,Niacinamide 10% Serum 30ml,29.90,Yes
+W-10209,Lucía Navarro,lucia.navarro@example.org,760 75 68 96,Bilbao,2026-11-08,SPF-01,Daily Fluid SPF50 50ml,22.90,no
+W-10209,Lucía Navarro,lucia.navarro@example.org,760 75 68 96,Bilbao,2026-11-08,SPF-01,Daily Fluid SPF50 50ml,22.90,no
+W-10210,LORENA LOZANO,lorena.lozano@mail.example  ,+34 603 962 209,Valencia,2026-11-02,MOI-01,Barrier Repair Moisturiser 50ml,27.90,
+W-10211,Lorena Rubio,lorena.rubio92@correo.example,711009897,Valencia,2026-08-15,KIT-01,Discovery Kit (5 minis),39.00,N
+W-10212,Lorena Rubio,lorena.rubio92@correo.example,0034711009897,Valencia,2026-11-16,CLN-01,Gentle Gel Cleanser 150ml,19.90,
+W-10213,Lucía Ruiz,lucia.ruiz2@mail.example,(+34) 616 92 98 44,Madrid,2025-05-24,SPF-01,Daily Fluid SPF50 50ml,22.90,1
+W-10214,Lucía Ruiz,lucia.ruiz2@mail.example,616929844,Madrid,2025-08-14,SER-01,Vitamin C Serum 30ml,34.90,true
+W-10215,Ainhoa Martín,,0034743177466,Madrid,2026-03-06,SER-01,Vitamin C Serum 30ml,34.90,no
+W-10216,Ainhoa Martín,ainhoa.martin@example.org,0034743177466,Madrid,2026-04-21,KIT-01,Discovery Kit (5 minis),39.00,N
+W-10217,Laura Núñez,laura.nunez90@mail.example,0034779214153,Barcelona,2024-03-06,SER-02,Niacinamide 10% Serum 30ml,29.90,Yes
+W-10218,Laura Núñez,laura.nunez90@mail.example,+34 779 214 153,Barcelona,2024-05-20,SER-01,Vitamin C Serum 30ml,34.90,
+W-10219,Eva Medina,eva.medina83@example.net,618 99 03 32,Sevilla,2024-07-13,SPF-01,Daily Fluid SPF50 50ml,22.90,false
+W-10220,Diego Serrano,diego.serrano@correo.example,627138312,Sevilla,2024-09-21,SER-02,Niacinamide 10% Serum 30ml,29.90,no
+W-10221,Iván Suárez,ivan.suarez4@example.org,729207425,Madrid,2026-11-12,SPF-01,Daily Fluid SPF50 50ml,22.90,yes
+W-10222,Teresa Rubio,teresa.rubio63@mail.example,645-260-645,Barcelona,2026-05-04,CLN-01,Gentle Gel Cleanser 150ml,19.90,Yes
+W-10223,Paula Alonso,paula.alonso@example.net,709658450,Sevilla,2026-01-08,SER-01,Vitamin C Serum 30ml,34.90,Yes
+W-10224,Paula Alonso,PAULA.ALONSO@EXAMPLE.NET,0034709658450,Sevilla,2026-02-28,CLN-01,Gentle Gel Cleanser 150ml,19.90,false
+W-10225,Pablo Romero,pablo.romero37@correo.example,+34 601 331 560,Valencia,2024-11-08,KIT-01,Discovery Kit (5 minis),39.00,false
+W-10226,Nerea Santos,nerea.santos@correo.example,,Barcelona,2026-11-04,SER-01,Vitamin C Serum 30ml,34.90,N
+W-10227,Hugo Gallego,hugo.gallego@example.net  ,,Valencia,2025-10-24,SPF-01,Daily Fluid SPF50 50ml,22.90,1
+W-10228,Hugo Gallego,hugo.gallego@example.net,746151575,Valencia,2026-01-16,CLN-01,Gentle Gel Cleanser 150ml,19.90,0
+W-10229,Pablo Núñez,pablo.nunez@example.com,+34 654 909 218,Madrid,2026-11-03,CLN-01,Gentle Gel Cleanser 150ml,19.90,N
+W-10230,Mario Guerrero,mario.guerrero78@example.net,614237336,Madrid,2025-01-29,ACC-01,Konjac Sponge,8.50,Yes
+W-10231,Mario Guerrero,mario.guerrero78@example.net,+34 614 237 336,Madrid,2025-03-07,MOI-01,Barrier Repair Moisturiser 50ml,27.90,yes
+W-10232,olga navarro,olga.navarro42@example.net,647 44 80 59,Madrid,2025-10-08,SER-01,Vitamin C Serum 30ml,34.90,false
+W-10233,Olga Navarro,olga.navarro42@example.net,0034647448059,Madrid,2026-01-07,MOI-01,Barrier Repair Moisturiser 50ml,27.90,N
+W-10234,Celia González,celia.gonzalez67@example.net,725284561,Sevilla,2025-07-13,CLN-01,Gentle Gel Cleanser 150ml,19.90,false
+W-10235,Hugo Díaz,hugo.diaz45@mail.example,(+34) 635 75 06 94,Barcelona,2024-11-28,SPF-01,Daily Fluid SPF50 50ml,22.90,yes
+W-10236,JAVIER RAMOS,javier.ramos@example.org,,Madrid,2026-06-20,SER-01,Vitamin C Serum 30ml,34.90,N
+W-10237,Javier Ramos,javier.ramos@example.org  ,,Madrid,2026-08-17,MSK-01,Green Clay Mask 75ml,24.90,
+W-10238,Eva Blanco,eva.blanco72@correo.example,791804418,Sevilla,2025-05-23,CLN-01,Gentle Gel Cleanser 150ml,19.90,yes
+W-10239,Mario Moreno,mario.moreno55@correo.example,+34 763 143 954,Barcelona,2025-10-23,SPF-01,Daily Fluid SPF50 50ml,22.90,N
+W-10240,Celia Rodríguez,celia.rodriguez@example.net  ,778172466,Málaga,2024-06-06,SPF-01,Daily Fluid SPF50 50ml,22.90,0
+W-10241,celia rodriguez,CELIA.RODRIGUEZ@MAIL.EXAMPLE,778-172-466,Málaga,2024-09-13,MOI-01,Barrier Repair Moisturiser 50ml,27.90,false
+W-10242,CELIA RODRÍGUEZ,celia.rodriguez@example.net,+34 778 172 466,Málaga,2024-10-17,CLN-01,Gentle Gel Cleanser 150ml,19.90,0
+W-10243,CELIA RODRIGUEZ, celia.rodriguez@mail.example,+34 778 172 466,Málaga,2024-12-17,SER-02,Niacinamide 10% Serum 30ml,29.90,no
+W-10244,CELIA RODRIGUEZ, celia.rodriguez@example.net,778172466,Málaga,2025-01-29,MOI-01,Barrier Repair Moisturiser 50ml,27.90,false
+W-10245,+34 684 852 580,laura.leon@example.com,,Madrid,2025-10-20,MOI-01,Barrier Repair Moisturiser 50ml,27.90,true
+W-10246,Laura León,,+34 684 852 580,Madrid,2025-12-26,SPF-01,Daily Fluid SPF50 50ml,22.90,
+W-10247,Pablo Molina,pablo.molina@mail.example,+34 788 784 999,Málaga,2024-03-27,SPF-01,Daily Fluid SPF50 50ml,22.90,Y
+W-10248,Pablo Molina,pablo.molina@mail.example,788784999,Málaga,2024-06-04,CLN-01,Gentle Gel Cleanser 150ml,19.90,Yes
+W-10249,Teresa Sanz,teresa.sanz@example.net,0034775660554,Málaga,2025-03-17,SPF-01,Daily Fluid SPF50 50ml,22.90,yes
+W-10250,Raúl Lozano,raul.lozano70@correo.example,785316244,Bilbao,2026-05-24,SER-02,Niacinamide 10% Serum 30ml,29.90,N
+W-10251,Paula Suárez,paula.suarez26@mail.example,,Málaga,2025-01-18,KIT-01,Discovery Kit (5 minis),39.00,no
+W-10252,Daniel Rodríguez,Daniel.rodriguez@mail.example,705807778,Barcelona,2025-01-10,SER-01,Vitamin C Serum 30ml,34.90,yes
+W-10253,Daniel Rodríguez,daniel.rodriguez7@example.net  ,(+34) 705 80 77 78,Barcelona,2025-02-27,KIT-01,Discovery Kit (5 minis),39.00,Yes
+W-10254,Andrea Morales,,693832717,Madrid,2025-12-23,SPF-01,Daily Fluid SPF50 50ml,22.90,1
+W-10255,Andrea Morales,andrea.morales50@correo.example,,Madrid,2026-03-25,MOI-01,Barrier Repair Moisturiser 50ml,27.90,true
+W-10256,Diego Romero,diego.romero16@example.com,0034793787366,Barcelona,2026-11-03,SER-02,Niacinamide 10% Serum 30ml,29.90,true
+W-10257,Pilar López,pilar.lopez@example.org,631 24 52 87,Valencia,2025-08-13,SER-01,Vitamin C Serum 30ml,34.90,0
+W-10258,Sara Ruiz,sara.ruiz2@example.net,+34 609 642 824,Málaga,2026-11-05,MSK-01,Green Clay Mask 75ml,24.90,true
+W-10259,Cristina Gallego,cristina.gallego74@example.com,681-495-744,Barcelona,2026-10-29,CLN-01,Gentle Gel Cleanser 150ml,19.90,1
+W-10260,Leire Ramos, leire.ramos84@mail.example,625204265,Sevilla,2024-11-27,SER-01,Vitamin C Serum 30ml,34.90,1
+W-10261,LEIRE RAMOS,leire.ramos84@mail.example,625-204-265,Sevilla,2025-01-13,MOI-01,Barrier Repair Moisturiser 50ml,27.90,Y
+W-10262,Leire Ramos,leire.ramos84@mail.example,+34 625 204 265,Sevilla,2025-03-18,MSK-01,Green Clay Mask 75ml,24.90,1
+W-10263,Leire Ramos,leire.ramos84@mail.example,(+34) 625 20 42 65,Sevilla,2025-04-21,KIT-01,Discovery Kit (5 minis),39.00,Yes
+W-10264,mario cortes,,+34 659 027 105,Sevilla,2026-08-23,SPF-01,Daily Fluid SPF50 50ml,22.90,Y
+W-10265,mario cortes,Mario.cortes80@example.net,659027105,Sevilla,2026-10-19,SPF-01,Daily Fluid SPF50 50ml,22.90,Y
+W-10266,Víctor Prieto,victor.prieto75@example.net,0034705518300,Sevilla,2025-02-15,MOI-01,Barrier Repair Moisturiser 50ml,27.90,true
+W-10267,Víctor Prieto,victor.prieto75@example.net,705518300,Sevilla,2025-05-08,SPF-01,Daily Fluid SPF50 50ml,22.90,
+W-10268,Víctor Prieto,victor.prieto75@example.net,705 51 83 00,Sevilla,2025-06-25,SER-02,Niacinamide 10% Serum 30ml,29.90,true
+W-10269,Víctor Prieto,victor.prieto75@example.net,0034705518300,Sevilla,2025-08-04,ACC-01,Konjac Sponge,8.50,
+W-10270,Paula Gutiérrez,paula.gutierrez47@example.net,,Sevilla,2026-10-28,ACC-01,Konjac Sponge,8.50,true
+W-10271,Ana Gil,ana.gil5@correo.example,+34 633 843 059,Valencia,2026-04-18,MSK-01,Green Clay Mask 75ml,24.90,1
+W-10272,alba iglesias,alba.iglesias57@example.net,+34 735 483 447,Madrid,2024-06-24,SPF-01,Daily Fluid SPF50 50ml,22.90,no
+W-10273,ALBA IGLESIAS,alba.iglesias87@example.net,735483447,Madrid,2024-09-19,MSK-01,Green Clay Mask 75ml,24.90,N
+W-10274,Álvaro Domínguez,alvaro.dominguez@correo.example,0034759392981,Madrid,2025-04-30,MOI-01,Barrier Repair Moisturiser 50ml,27.90,1
+W-10275,Álvaro Domínguez,alvaro.dominguez@correo.example,759 39 29 81,Madrid,2025-06-15,SER-01,Vitamin C Serum 30ml,34.90,Y
+W-10276,Rubén Guerrero,ruben.guerrero@example.com,(+34) 687 30 37 52,Barcelona,2024-08-11,MOI-01,Barrier Repair Moisturiser 50ml,27.90,Yes
+W-10277,María Navarro,maria.navarro@mail.example,651837612,Zaragoza,2024-08-21,CLN-01,Gentle Gel Cleanser 150ml,19.90,true
+W-10278,María Navarro,maria.navarro@mail.example,+34 651 837 612,Zaragoza,2024-10-23,SER-02,Niacinamide 10% Serum 30ml,29.90,1
+W-10279,Rebeca Cruz,rebeca.cruz@mail.example,,Barcelona,2026-11-03,MOI-01,Barrier Repair Moisturiser 50ml,27.90,Y
+W-10280,Laura Blanco,laura.blanco54@example.net,752743680,Málaga,2025-04-30,KIT-01,Discovery Kit (5 minis),39.00,1
+W-10281,Alba González,alba.gonzalez@example.com,(+34) 726 14 22 51,Valencia,2026-11-05,MOI-01,Barrier Repair Moisturiser 50ml,27.90,N
+W-10282,Paula Gil,paula.gil58@example.net,,Valencia,2025-11-17,MSK-01,Green Clay Mask 75ml,24.90,false
+W-10283,Paula Gil,paula.gil58@example.net,0034660581885,Valencia,2025-12-22,KIT-01,Discovery Kit (5 minis),39.00,
+W-10284,PAULA GIL,paula.gil58@example.net  ,660-581-885,Valencia,2026-02-10,SPF-01,Daily Fluid SPF50 50ml,22.90,no
+W-10285,Óscar Hernández,oscar.hernandez@correo.example,677 09 13 17,Barcelona,2026-05-26,SPF-01,Daily Fluid SPF50 50ml,22.90,1
+W-10286,Óscar Hernández,Oscar.hernandez@correo.example,0034677091317,Barcelona,2026-07-15,MSK-01,Green Clay Mask 75ml,24.90,Y
+W-10287,LUCÍA HERNÁNDEZ,lucia.hernandez@mail.example  ,677091317,Barcelona,2026-01-14,CLN-01,Gentle Gel Cleanser 150ml,19.90,Y
+W-10288,Eva Ortega,Eva.ortega65@correo.example,677-603-423,Barcelona,2024-09-03,SPF-01,Daily Fluid SPF50 50ml,22.90,Yes
+W-10289, Eva  Ortega ,eva.ortega65@correo.example  ,677-603-423,Barcelona,2024-10-25,CLN-01,Gentle Gel Cleanser 150ml,19.90,Y
+W-10290, Hugo  Ortega ,hugo.ortega@mail.example,677603423,Barcelona,2024-05-23,ACC-01,Konjac Sponge,8.50,0
+W-10291,Hugo Ortega, hugo.ortega@mail.example,677 60 34 23,Barcelona,2024-08-20,MOI-01,Barrier Repair Moisturiser 50ml,27.90,0
+W-10292, Patricia  Alonso , patricia.alonso25@example.org,674366304,Zaragoza,2026-04-16,SER-01,Vitamin C Serum 30ml,34.90,Yes
+W-10293,Valeria Alonso,valeria.alonso@example.com,674-366-304,Zaragoza,2024-04-10,SER-01,Vitamin C Serum 30ml,34.90,Yes
+W-10294,MARIA GARRIDO,MARIA.GARRIDO@EXAMPLE.NET,0034621687078,Valencia,2025-10-08,SER-01,Vitamin C Serum 30ml,34.90,yes
+W-10295,MARÍA GARRIDO,maria.garrido@example.net,621 68 70 78,Valencia,2026-01-08,KIT-01,Discovery Kit (5 minis),39.00,true
+W-10296,Adrián Garrido,adrian.garrido@example.org,+34 621 687 078,Valencia,2026-07-29,CLN-01,Gentle Gel Cleanser 150ml,19.90,Y
+W-10297,ELENA CORTES,elena.cortes86@example.com,735-568-382,Valencia,2025-02-18,CLN-01,Gentle Gel Cleanser 150ml,19.90,1
+W-10298,ELENA CORTÉS,Elena.cortes86@example.com,(+34) 735 56 83 82,Valencia,2025-04-15,SER-02,Niacinamide 10% Serum 30ml,29.90,1
+W-10299,maria lopez, maria.lopez@example.org,700653082,Madrid,2025-09-19,SER-01,Vitamin C Serum 30ml,34.90,
+W-10300,CELIA ORTEGA, celia.ortega16@example.com,0034726352318,Sevilla,2026-02-07,MOI-01,Barrier Repair Moisturiser 50ml,27.90,false
+W-10301,Celia Ortega,,(+34) 726 35 23 18,Sevilla,2026-03-16,CLN-01,Gentle Gel Cleanser 150ml,19.90,no
+W-10302, Raquel  Rodríguez ,raquel.rodriguez36@example.org  ,(+34) 661 76 67 52,Zaragoza,2025-04-21,SPF-01,Daily Fluid SPF50 50ml,22.90,1
+W-10303,SOFÍA SERRANO,sofia.serrano52@example.net,,Madrid,2024-07-30,SER-02,Niacinamide 10% Serum 30ml,29.90,yes
+W-10304,ana vidal,ANA.VIDAL93@CORREO.EXAMPLE,(+34) 765 33 87 95,Sevilla,2024-04-18,MSK-01,Green Clay Mask 75ml,24.90,
+W-10305,OLGA CALVO,olga.calvo@mail.example  ,777-288-420,Madrid,2025-08-14,MOI-01,Barrier Repair Moisturiser 50ml,27.90,Y
+W-10306,Sofía Torres,SOFIA.TORRES35@MAIL.EXAMPLE,611125736,Barcelona,2024-02-15,KIT-01,Discovery Kit (5 minis),39.00,
+W-10307, Sofía  Torres ,sofia.torres35@mail.example,611125736,Barcelona,2024-05-31,SPF-01,Daily Fluid SPF50 50ml,22.90,N
+W-10308,VÍCTOR MÉNDEZ,victor.mendez@example.org,620-808-333,Sevilla,2024-06-24,SPF-01,Daily Fluid SPF50 50ml,22.90,Yes
+W-10309,victor mendez,victor.mendez@example.org,620808333,Sevilla,2024-09-03,SER-01,Vitamin C Serum 30ml,34.90,yes
+W-10310,VÍCTOR MÉNDEZ,victor.mendez@example.org,0034620808333,Sevilla,2024-10-22,SER-02,Niacinamide 10% Serum 30ml,29.90,true
+W-10311, Víctor  Méndez ,Victor.mendez@example.org,620-808-333,Sevilla,2025-02-01,SER-02,Niacinamide 10% Serum 30ml,29.90,Yes
+W-10312,victor mendez,,620 80 83 33,Sevilla,2025-03-23,SPF-01,Daily Fluid SPF50 50ml,22.90,Y
+W-10313,paula iglesias, paula.iglesias@example.com,,Sevilla,2024-04-27,SPF-01,Daily Fluid SPF50 50ml,22.90,
+W-10314,paula iglesias,paula.iglesias@example.com,+34 744 018 785,Sevilla,2024-07-17,MSK-01,Green Clay Mask 75ml,24.90,no
+W-10315,lucia herrera,lucia.herrera@correo.example  ,0034700949238,Barcelona,2025-10-28,SER-01,Vitamin C Serum 30ml,34.90,yes
+W-10316,celia guerrero,celia.guerrero@mail.example,763-406-016,Málaga,2024-08-25,SER-01,Vitamin C Serum 30ml,34.90,
+W-10317,Celia Guerrero,,763406016,Málaga,2024-10-07,SER-01,Vitamin C Serum 30ml,34.90,Yes
+W-10318,monica garrido,MONICA.GARRIDO@MAIL.EXAMPLE,+34 605 925 657,Madrid,2026-01-18,CLN-01,Gentle Gel Cleanser 150ml,19.90,Y
+W-10318,monica garrido,MONICA.GARRIDO@MAIL.EXAMPLE,+34 605 925 657,Madrid,2026-01-18,CLN-01,Gentle Gel Cleanser 150ml,19.90,Y
+W-10319,Rebeca Torres,rebeca.torres@example.com,737418371,Valencia,2026-01-10,CLN-01,Gentle Gel Cleanser 150ml,19.90,yes
+W-10320, Claudia  Guerrero ,claudia.guerrero64@example.com,0034666447266,Barcelona,2025-06-07,SPF-01,Daily Fluid SPF50 50ml,22.90,1
+W-10321, Miriam  Alonso ,miriam.alonso69@example.com,719-325-827,Madrid,2025-01-22,MOI-01,Barrier Repair Moisturiser 50ml,27.90,false
+W-10322,MIRIAM ALONSO,miriam.alonso69@example.com  ,719325827,Madrid,2025-05-07,KIT-01,Discovery Kit (5 minis),39.00,N
+W-10323,julia cano,julia.cano67@example.org,725677695,Barcelona,2024-05-28,SER-01,Vitamin C Serum 30ml,34.90,no
+W-10324, Julia  Cano ,julia.cano67@example.org,725 67 76 95,Barcelona,2024-08-21,SER-02,Niacinamide 10% Serum 30ml,29.90,0
+W-10325, Jorge  Méndez ,jorge.mendez85@example.org  ,716108958,Valencia,2024-02-15,SPF-01,Daily Fluid SPF50 50ml,22.90,yes
+W-10326,marcos perez,marcos.perez47@mail.example  ,+34 652 252 704,Madrid,2024-09-25,SPF-01,Daily Fluid SPF50 50ml,22.90,Y
+W-10327,lorena cortes,lorena.cortes43@example.net,(+34) 649 50 54 93,Barcelona,2024-12-21,ACC-01,Konjac Sponge,8.50,Yes
+W-10328,Elena Fernández, elena.fernandez@example.org,0034626697579,Barcelona,2024-09-03,SPF-01,Daily Fluid SPF50 50ml,22.90,
+W-10329, Elena  Fernández ,ELENA.FERNANDEZ@EXAMPLE.ORG,,Barcelona,2024-11-22,ACC-01,Konjac Sponge,8.50,Yes
+W-10330,Elena Fernández,elena.fernandez@example.org,626-697-579,Barcelona,2024-12-30,SER-02,Niacinamide 10% Serum 30ml,29.90,true
+W-10331,MÓNICA SANZ, monica.sanz28@example.net,(+34) 617 06 56 44,Madrid,2026-02-17,MOI-01,Barrier Repair Moisturiser 50ml,27.90,no
+W-10332,OLGA SÁNCHEZ,OLGA.SANCHEZ@MAIL.EXAMPLE,,Valencia,2026-06-25,SER-02,Niacinamide 10% Serum 30ml,29.90,Yes
+W-10333,Olga Sánchez,olga.sanchez@mail.example,658-937-567,Valencia,2026-08-08,SPF-01,Daily Fluid SPF50 50ml,22.90,Y
+W-10334,hugo mendez,HUGO.MENDEZ@MAIL.EXAMPLE,,Madrid,2026-09-02,MOI-01,Barrier Repair Moisturiser 50ml,27.90,false
+W-10335,Marcos Cano,MARCOS.CANO@EXAMPLE.COM,704236164,Barcelona,2024-07-07,CLN-01,Gentle Gel Cleanser 150ml,19.90,1
+W-10336,MARCOS CANO,Marcos.cano@example.com,+34 704 236 164,Barcelona,2024-08-22,CLN-01,Gentle Gel Cleanser 150ml,19.90,yes
+W-10337,SERGIO LOZANO,sergio.lozano24@example.org,+34 679 474 457,Madrid,2024-03-13,SPF-01,Daily Fluid SPF50 50ml,22.90,1
+W-10338,adrian rodriguez,Adrian.rodriguez99@example.org,721-843-861,Barcelona,2024-07-01,ACC-01,Konjac Sponge,8.50,Y
+W-10339,ÓSCAR ORTEGA,oscar.ortega18@example.com,+34 796 540 792,Bilbao,2025-02-04,KIT-01,Discovery Kit (5 minis),39.00,yes
+W-10340,ÓSCAR ORTEGA,oscar.ortega18@example.com,796540792,Bilbao,2025-04-14,MSK-01,Green Clay Mask 75ml,24.90,Y
+W-10341,601258348, mario.ruiz@example.org,,Sevilla,2024-11-04,MOI-01,Barrier Repair Moisturiser 50ml,27.90,N
+W-10342,paula cortes,paula.cortes@example.net,+34 729 957 021,Madrid,2025-11-12,CLN-01,Gentle Gel Cleanser 150ml,19.90,true
+W-10343,teresa medina,teresa.medina@mail.example,0034655565846,Barcelona,2025-04-08,SPF-01,Daily Fluid SPF50 50ml,22.90,yes
+W-10344,MARTA CRUZ,marta.cruz66@mail.example,+34 652 457 321,Valencia,2025-09-12,SPF-01,Daily Fluid SPF50 50ml,22.90,yes
+W-10345,patricia lozano,PATRICIA.LOZANO29@EXAMPLE.COM,712-113-161,Sevilla,2026-05-11,SPF-01,Daily Fluid SPF50 50ml,22.90,1
+W-10346,PATRICIA LOZANO,,+34 712 113 161,Sevilla,2026-08-14,MOI-01,Barrier Repair Moisturiser 50ml,27.90,true
+W-10347,Lorena Medina,Lorena.medina53@correo.example,713401640,Madrid,2026-03-06,MOI-01,Barrier Repair Moisturiser 50ml,27.90,
+W-10348,Julia López,JULIA.LOPEZ@CORREO.EXAMPLE,,Bilbao,2024-01-22,SER-01,Vitamin C Serum 30ml,34.90,yes
+W-10349,Julia López, julia.lopez@correo.example,,Bilbao,2024-03-26,CLN-01,Gentle Gel Cleanser 150ml,19.90,
+W-10350,beatriz gil,beatriz.gil6@example.net,747633558,Valencia,2025-12-26,SPF-01,Daily Fluid SPF50 50ml,22.90,N
+W-10351,Beatriz Gil,beatriz.gil6@example.net,+34 747 633 558,Valencia,2026-02-20,SPF-01,Daily Fluid SPF50 50ml,22.90,no
+W-10352,BEATRIZ HERRERA,beatriz.herrera@example.com,755742332,Madrid,2024-05-24,ACC-01,Konjac Sponge,8.50,Y
+W-10353,Beatriz Herrera, beatriz.herrera@example.com,(+34) 755 74 23 32,Madrid,2024-08-22,CLN-01,Gentle Gel Cleanser 150ml,19.90,Yes
+W-10354,Beatriz Herrera, beatriz.herrera@example.com,755-742-332,Madrid,2024-11-25,SER-02,Niacinamide 10% Serum 30ml,29.90,Y
+W-10354,Beatriz Herrera, beatriz.herrera@example.com,755-742-332,Madrid,2024-11-25,SER-02,Niacinamide 10% Serum 30ml,29.90,Y
+W-10355,Pilar Sánchez,pilar.sanchez20@example.com,+34 652 717 438,Madrid,2026-05-31,MSK-01,Green Clay Mask 75ml,24.90,true
+W-10356,eva sanchez,EVA.SANCHEZ62@MAIL.EXAMPLE,697-302-165,Barcelona,2024-03-26,SER-01,Vitamin C Serum 30ml,34.90,Yes
+W-10357,Ainhoa Ramos,ainhoa.ramos71@example.com  ,0034624371441,Madrid,2025-11-09,CLN-01,Gentle Gel Cleanser 150ml,19.90,Yes
+W-10358,DIEGO TORRES,Diego.torres94@example.net,+34 629 348 992,Barcelona,2025-03-23,MOI-01,Barrier Repair Moisturiser 50ml,27.90,no
+W-10359,daniel navarro,daniel.navarro17@example.org,0034604979980,Madrid,2024-02-18,KIT-01,Discovery Kit (5 minis),39.00,yes
+W-10360,Claudia Ramos,CLAUDIA.RAMOS1@EXAMPLE.ORG,+34 771 072 501,Sevilla,2024-09-30,SER-02,Niacinamide 10% Serum 30ml,29.90,0
+W-10361,Claudia Ramos,claudia.ramos1@example.org,771072501,Sevilla,2024-12-12,MSK-01,Green Clay Mask 75ml,24.90,false
+W-10362,claudia ramos,claudia.ramos1@example.org,771-072-501,Sevilla,2025-01-15,ACC-01,Konjac Sponge,8.50,false
+W-10363,CLAUDIA RAMOS,claudia.ramos1@example.org,771-072-501,Sevilla,2025-03-16,CLN-01,Gentle Gel Cleanser 150ml,19.90,N
+W-10364,CLAUDIA RAMOS,claudia.ramos1@example.org,,Sevilla,2025-06-23,SPF-01,Daily Fluid SPF50 50ml,22.90,0
+W-10364,CLAUDIA RAMOS,claudia.ramos1@example.org,,Sevilla,2025-06-23,SPF-01,Daily Fluid SPF50 50ml,22.90,0
+W-10365,Claudia Ramos,claudia.ramos1@example.org,771072501,Sevilla,2025-08-15,SER-02,Niacinamide 10% Serum 30ml,29.90,0
+W-10366,PABLO FERNANDEZ,pablo.fernandez80@mail.example,0034621394423,Bilbao,2024-12-26,SER-01,Vitamin C Serum 30ml,34.90,0
+W-10367,RAQUEL FERNANDEZ,raquel.fernandez@mail.example,,Sevilla,2026-08-04,ACC-01,Konjac Sponge,8.50,0
+W-10368, Raquel  Fernández ,Raquel.fernandez@mail.example,686 17 00 49,Sevilla,2026-10-09,CLN-01,Gentle Gel Cleanser 150ml,19.90,N
+W-10369,Andrea Marín,andrea.marin9@example.com  ,681-872-226,Valencia,2025-12-22,SER-01,Vitamin C Serum 30ml,34.90,
+W-10370,Elena Garrido,elena.garrido@example.com,+34 693 655 694,Barcelona,2026-08-11,SPF-01,Daily Fluid SPF50 50ml,22.90,Yes
+W-10371,ines castro,Ines.castro37@mail.example,630963627,Madrid,2024-06-11,MOI-01,Barrier Repair Moisturiser 50ml,27.90,N
+W-10372,SOFÍA SANTOS,sofia.santos76@mail.example  ,678175958,Madrid,2026-05-06,CLN-01,Gentle Gel Cleanser 150ml,19.90,1
+W-10373,SOFIA SANTOS,sofia.santos76@mail.example  ,0034678175958,Madrid,2026-08-06,CLN-01,Gentle Gel Cleanser 150ml,19.90,Yes
+W-10374,EVA GARCÍA, eva.garcia14@example.net,0034683522526,Barcelona,2024-03-25,MOI-01,Barrier Repair Moisturiser 50ml,27.90,false
+W-10375,SILVIA IGLESIAS,silvia.iglesias@example.com,(+34) 671 09 52 95,Sevilla,2025-07-15,KIT-01,Discovery Kit (5 minis),39.00,yes
+W-10376,MARIO CASTILLO,mario.castillo@example.net,0034605979804,Barcelona,2024-01-11,SPF-01,Daily Fluid SPF50 50ml,22.90,1
+W-10377,Daniel Molina,daniel.molina31@example.org,647 22 03 62,Málaga,2025-09-23,SPF-01,Daily Fluid SPF50 50ml,22.90,Y
+W-10378,Daniel Molina, daniel.molina31@example.org,647220362,Málaga,2025-11-19,SPF-01,Daily Fluid SPF50 50ml,22.90,Yes
+W-10379,JAVIER RODRÍGUEZ,javier.rodriguez@correo.example,0034763462401,Málaga,2025-04-13,CLN-01,Gentle Gel Cleanser 150ml,19.90,Yes
+W-10380, Ángela  Suárez ,angela.suarez@example.com,667-218-522,Madrid,2024-02-17,SPF-01,Daily Fluid SPF50 50ml,22.90,
+W-10381,ÁNGELA SUÁREZ,ANGELA.SUAREZ@EXAMPLE.COM,667-218-522,Madrid,2024-05-04,CLN-01,Gentle Gel Cleanser 150ml,19.90,1
+W-10382, Rocío  Suárez ,rocio.suarez16@correo.example,+34 780 854 048,Bilbao,2026-05-03,SER-01,Vitamin C Serum 30ml,34.90,false
+W-10383,Daniel López,,620-086-202,Valencia,2025-12-23,CLN-01,Gentle Gel Cleanser 150ml,19.90,true
+W-10384, Daniel  López ,daniel.lopez84@example.net,620-086-202,Valencia,2026-02-18,MSK-01,Green Clay Mask 75ml,24.90,1
+W-10385,oscar martin,oscar.martin54@correo.example  ,0034601025759,Barcelona,2025-04-11,MOI-01,Barrier Repair Moisturiser 50ml,27.90,N
+W-10386,beatriz lozano,Beatriz.lozano@mail.example,+34 717 721 105,Barcelona,2025-10-04,SPF-01,Daily Fluid SPF50 50ml,22.90,1
+W-10387,María Sanz,maria.sanz@example.com,604 07 33 60,Barcelona,2026-04-15,MSK-01,Green Clay Mask 75ml,24.90,0
+W-10388,María Sanz,maria.sanz@example.com,+34 604 073 360,Barcelona,2026-07-11,SER-01,Vitamin C Serum 30ml,34.90,false
+W-10389,ADRIAN GOMEZ,adrian.gomez@example.org  ,797-733-866,Sevilla,2026-08-12,MOI-01,Barrier Repair Moisturiser 50ml,27.90,false
+W-10390,CELIA CALVO,celia.calvo94@example.net,+34 648 652 126,Málaga,2024-08-15,CLN-01,Gentle Gel Cleanser 150ml,19.90,true
+W-10391,ADRIÁN GARCÍA,adrian.garcia67@example.net,737514958,Bilbao,2024-07-08,KIT-01,Discovery Kit (5 minis),39.00,Yes
+W-10392,Adrián García,,0034737514958,Bilbao,2024-09-14,MSK-01,Green Clay Mask 75ml,24.90,yes
+W-10393,Laura Prieto,,735189602,Bilbao,2024-06-10,SER-01,Vitamin C Serum 30ml,34.90,0
+W-10394,Laura Prieto,laura.prieto@correo.example,735-189-602,Bilbao,2024-07-19,SPF-01,Daily Fluid SPF50 50ml,22.90,false
+W-10395,Laura Prieto,laura.prieto@correo.example  ,735-189-602,Bilbao,2024-10-16,MSK-01,Green Clay Mask 75ml,24.90,false
+W-10396,LAURA PRIETO,laura.prieto@correo.example,+34 735 189 602,Bilbao,2024-12-12,SER-02,Niacinamide 10% Serum 30ml,29.90,N
+W-10397,sara herrera,sara.herrera@example.org,+34 703 270 873,Barcelona,2025-02-08,SPF-01,Daily Fluid SPF50 50ml,22.90,true
+W-10398,Claudia Calvo,claudia.calvo@example.org,673462520,Valencia,2026-09-24,SER-02,Niacinamide 10% Serum 30ml,29.90,Y
+W-10399, Pilar  Rodríguez ,pilar.rodriguez77@example.com,610832495,Madrid,2026-09-12,SER-02,Niacinamide 10% Serum 30ml,29.90,1
+W-10400,ines ramos,ines.ramos66@mail.example,707604008,Bilbao,2026-05-07,CLN-01,Gentle Gel Cleanser 150ml,19.90,true
+W-10401,SARA MORENO, sara.moreno@example.org,606 48 74 02,Sevilla,2025-06-23,CLN-01,Gentle Gel Cleanser 150ml,19.90,false
+W-10402,Sara Moreno,SARA.MORENO@EXAMPLE.ORG,+34 606 487 402,Sevilla,2025-09-15,KIT-01,Discovery Kit (5 minis),39.00,0
+W-10403,Sara Moreno, sara.moreno@example.org,0034606487402,Sevilla,2025-12-23,CLN-01,Gentle Gel Cleanser 150ml,19.90,no
+W-10404,sara moreno,sara.moreno@example.org,+34 606 487 402,Sevilla,2026-03-15,MOI-01,Barrier Repair Moisturiser 50ml,27.90,0
+W-10405,Cristina Muñoz, cristina.munoz84@example.net,693826103,Sevilla,2024-12-20,ACC-01,Konjac Sponge,8.50,true
+W-10406,CRISTINA MUÑOZ,,(+34) 693 82 61 03,Sevilla,2025-03-06,ACC-01,Konjac Sponge,8.50,Y
+W-10407,SARA VÁZQUEZ,sara.vazquez@correo.example,+34 702 627 274,Madrid,2026-05-03,SER-02,Niacinamide 10% Serum 30ml,29.90,true
+W-10408,cristina medina,cristina.medina48@example.com,745990385,Sevilla,2024-04-13,MOI-01,Barrier Repair Moisturiser 50ml,27.90,true
+W-10409,Ainhoa Romero,ainhoa.romero22@example.org,652268320,Valencia,2025-12-05,SPF-01,Daily Fluid SPF50 50ml,22.90,Yes
+W-10410,MIRIAM MOLINA,miriam.molina90@example.org,+34 604 536 208,Sevilla,2025-08-28,CLN-01,Gentle Gel Cleanser 150ml,19.90,1
+W-10411,NURIA VIDAL,nuria.vidal57@example.org  ,+34 673 577 156,Madrid,2026-09-20,SPF-01,Daily Fluid SPF50 50ml,22.90,true
+W-10412,NOELIA GARRIDO, noelia.garrido@example.org,+34 622 087 470,Sevilla,2026-02-19,SPF-01,Daily Fluid SPF50 50ml,22.90,false
+W-10413,NOELIA GARRIDO,noelia.garrido@example.org,,Sevilla,2026-03-24,SER-01,Vitamin C Serum 30ml,34.90,false
+W-10414,noelia garrido,noelia.garrido@example.org  ,622-087-470,Sevilla,2026-07-04,CLN-01,Gentle Gel Cleanser 150ml,19.90,
+W-10415,ruben vidal,ruben.vidal@example.com,0034707941756,Málaga,2024-03-05,CLN-01,Gentle Gel Cleanser 150ml,19.90,Yes
+W-10416,ruben vidal,Ruben.vidal@example.com,707941756,Málaga,2024-04-11,CLN-01,Gentle Gel Cleanser 150ml,19.90,1
+W-10417,MARÍA GIL,maria.gil14@example.org,(+34) 728 82 61 89,Sevilla,2025-03-03,MSK-01,Green Clay Mask 75ml,24.90,Y
+W-10418, Raquel  Hernández ,RAQUEL.HERNANDEZ54@EXAMPLE.ORG,653 25 01 76,Zaragoza,2025-12-08,MOI-01,Barrier Repair Moisturiser 50ml,27.90,yes
+W-10419,Pablo Gallego,pablo.gallego58@example.org,752418959,Barcelona,2024-10-25,MOI-01,Barrier Repair Moisturiser 50ml,27.90,true
+W-10420,Pablo Gallego,,0034752418959,Barcelona,2025-01-19,MSK-01,Green Clay Mask 75ml,24.90,Yes

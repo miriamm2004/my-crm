@@ -1,0 +1,151 @@
+sale_id,buyer_name,phone,city,sold_at,event,sku,product_name,amount_eur,sms_optin
+P-5001,OLGA SERRANO,753519047,Madrid,16/03/2024,Pop-up Malasaña,MOI-01,Barrier Repair Moisturiser 50ml,25.11,
+P-5002, Celia  Herrera ,610 48 10 35,Madrid,16/03/2024,Pop-up Malasaña,MOI-01,Barrier Repair Moisturiser 50ml,25.11,no
+P-5003,Rubén Díaz,(+34) 679 02 77 52,Madrid,16/03/2024,Pop-up Malasaña,SPF-01,Daily Fluid SPF50 50ml,20.61,0
+P-5004,ÁLVARO ROMERO,+34 600 524 900,Madrid,16/03/2024,Pop-up Malasaña,SER-02,Niacinamide 10% Serum 30ml,26.91,Yes
+P-5005,Iván Pérez,789-794-864,Madrid,16/03/2024,Pop-up Malasaña,SPF-01,Daily Fluid SPF50 50ml,20.61,N
+P-5006,Mónica Romero,(+34) 710 05 46 59,Madrid,16/03/2024,Pop-up Malasaña,CLN-01,Gentle Gel Cleanser 150ml,17.91,0
+P-5007,Beatriz Herrera,755 74 23 32,Madrid,16/03/2024,Pop-up Malasaña,SER-02,Niacinamide 10% Serum 30ml,26.91,N
+P-5008,MARÍA MÉNDEZ,799-961-953,Barcelona,25/05/2024,Mercat Born Market,SER-01,Vitamin C Serum 30ml,31.41,
+P-5009,Nerea Núñez,770834098,Barcelona,25/05/2024,Mercat Born Market,ACC-01,Konjac Sponge,7.65,1
+P-5010,Raquel Rubio,0034707773944,Barcelona,25/05/2024,Mercat Born Market,MOI-01,Barrier Repair Moisturiser 50ml,25.11,1
+P-5011,ANGELA GONZALEZ,702372961,Barcelona,25/05/2024,Mercat Born Market,SER-02,Niacinamide 10% Serum 30ml,26.91,N
+P-5012,Irene Vázquez,668 63 67 80,Barcelona,25/05/2024,Mercat Born Market,CLN-01,Gentle Gel Cleanser 150ml,17.91,no
+P-5013,Inés Navarro,642046879,Barcelona,25/05/2024,Mercat Born Market,CLN-01,Gentle Gel Cleanser 150ml,17.91,true
+P-5014,EVA GARCÍA,683522526,Barcelona,25/05/2024,Mercat Born Market,SER-02,Niacinamide 10% Serum 30ml,26.91,true
+P-5015,MARIO CASTILLO,(+34) 605 97 98 04,Barcelona,25/05/2024,Mercat Born Market,CLN-01,Gentle Gel Cleanser 150ml,17.91,false
+P-5016,BEATRIZ LOZANO,717721105,Barcelona,25/05/2024,Mercat Born Market,SPF-01,Daily Fluid SPF50 50ml,20.61,yes
+P-5017,maria sanz,604073360,Barcelona,25/05/2024,Mercat Born Market,MSK-01,Green Clay Mask 75ml,22.41,no
+P-5018,LUCÍA CALVO,757490681,Barcelona,25/05/2024,Mercat Born Market,MOI-01,Barrier Repair Moisturiser 50ml,25.11,Y
+P-5019,PATRICIA MUÑOZ,+34 610 457 556,Barcelona,25/05/2024,Mercat Born Market,SPF-01,Daily Fluid SPF50 50ml,20.61,yes
+P-5020,ANDREA NUNEZ,+34 717 472 600,Valencia,21/09/2024,Pop-up Ruzafa,KIT-01,Discovery Kit (5 minis),35.10,0
+P-5021,Nerea Gómez,701465761,Valencia,21/09/2024,Pop-up Ruzafa,SER-02,Niacinamide 10% Serum 30ml,26.91,no
+P-5022,CRISTINA MORENO,0034690701478,Valencia,21/09/2024,Pop-up Ruzafa,SER-01,Vitamin C Serum 30ml,31.41,no
+P-5023,MONICA GOMEZ,709-008-303,Valencia,21/09/2024,Pop-up Ruzafa,SPF-01,Daily Fluid SPF50 50ml,20.61,no
+P-5024,alvaro ramirez,0034613051616,Valencia,21/09/2024,Pop-up Ruzafa,MOI-01,Barrier Repair Moisturiser 50ml,25.11,
+P-5025,PATRICIA CASTRO,695 73 48 13,Valencia,21/09/2024,Pop-up Ruzafa,SER-01,Vitamin C Serum 30ml,31.41,Yes
+P-5026,Marcos García,611 97 42 42,Valencia,21/09/2024,Pop-up Ruzafa,SPF-01,Daily Fluid SPF50 50ml,20.61,N
+P-5027,Andrea Marín,681872226,Valencia,21/09/2024,Pop-up Ruzafa,CLN-01,Gentle Gel Cleanser 150ml,17.91,
+P-5028,Ainhoa Romero,652268320,Valencia,21/09/2024,Pop-up Ruzafa,SER-02,Niacinamide 10% Serum 30ml,26.91,no
+P-5029,maria sanz,604-073-360,Barcelona,21/09/2024,Pop-up Ruzafa,MOI-01,Barrier Repair Moisturiser 50ml,25.11,N
+P-5030, Mónica  Gómez ,709008303,Valencia,21/09/2024,Pop-up Ruzafa,ACC-01,Konjac Sponge,7.65,
+P-5031,olga cortes,722250435,Madrid,30/11/2024,Christmas Market Chamberí,ACC-01,Konjac Sponge,7.65,N
+P-5032,Mario Torres,0034717033699,Madrid,30/11/2024,Christmas Market Chamberí,CLN-01,Gentle Gel Cleanser 150ml,17.91,Y
+P-5033,BEATRIZ HERRERA,0034755742332,Madrid,30/11/2024,Christmas Market Chamberí,ACC-01,Konjac Sponge,7.65,false
+P-5034,Sara Vázquez,0034702627274,Madrid,30/11/2024,Christmas Market Chamberí,SER-01,Vitamin C Serum 30ml,31.41,Y
+P-5035,nuria vidal,673-577-156,Madrid,30/11/2024,Christmas Market Chamberí,SPF-01,Daily Fluid SPF50 50ml,20.61,
+P-5036,Nuria Iglesias,+34 759 004 718,Sevilla,08/03/2025,Beauty Fair Sevilla,SER-02,Niacinamide 10% Serum 30ml,26.91,N
+P-5037,ÁLVARO GÓMEZ,+34 617 078 874,Sevilla,08/03/2025,Beauty Fair Sevilla,SER-02,Niacinamide 10% Serum 30ml,26.91,false
+P-5038,Raúl Torres,616 87 28 54,Sevilla,08/03/2025,Beauty Fair Sevilla,SPF-01,Daily Fluid SPF50 50ml,20.61,N
+P-5039,Valeria Gallego,+34 646 842 034,Sevilla,08/03/2025,Beauty Fair Sevilla,MSK-01,Green Clay Mask 75ml,22.41,
+P-5040,elena delgado,+34 768 583 427,Sevilla,08/03/2025,Beauty Fair Sevilla,SER-02,Niacinamide 10% Serum 30ml,26.91,true
+P-5041,PABLO LOZANO,789-664-950,Sevilla,08/03/2025,Beauty Fair Sevilla,CLN-01,Gentle Gel Cleanser 150ml,17.91,
+P-5042,Mónica Muñoz,726818812,Sevilla,08/03/2025,Beauty Fair Sevilla,SER-01,Vitamin C Serum 30ml,31.41,Y
+P-5043,NURIA ALONSO,746783184,Sevilla,08/03/2025,Beauty Fair Sevilla,SER-01,Vitamin C Serum 30ml,31.41,
+P-5044,Claudia Ramos,771072501,Sevilla,08/03/2025,Beauty Fair Sevilla,SER-01,Vitamin C Serum 30ml,31.41,
+P-5045,RAQUEL FERNÁNDEZ,686170049,Sevilla,08/03/2025,Beauty Fair Sevilla,SPF-01,Daily Fluid SPF50 50ml,20.61,N
+P-5046,Silvia Iglesias,671-095-295,Sevilla,08/03/2025,Beauty Fair Sevilla,SPF-01,Daily Fluid SPF50 50ml,20.61,true
+P-5047,ADRIÁN GÓMEZ,797-733-866,Sevilla,08/03/2025,Beauty Fair Sevilla,KIT-01,Discovery Kit (5 minis),35.10,
+P-5048,SARA MORENO,0034606487402,Sevilla,08/03/2025,Beauty Fair Sevilla,SER-01,Vitamin C Serum 30ml,31.41,Yes
+P-5049,Cristina Muñoz,+34 693 826 103,Sevilla,08/03/2025,Beauty Fair Sevilla,CLN-01,Gentle Gel Cleanser 150ml,17.91,
+P-5050,Miriam Prieto,612743544,Sevilla,08/03/2025,Beauty Fair Sevilla,CLN-01,Gentle Gel Cleanser 150ml,17.91,false
+P-5051,Cristina Medina,745-990-385,Sevilla,08/03/2025,Beauty Fair Sevilla,SER-01,Vitamin C Serum 30ml,31.41,yes
+P-5052, Miriam  Molina ,(+34) 604 53 62 08,Sevilla,08/03/2025,Beauty Fair Sevilla,KIT-01,Discovery Kit (5 minis),35.10,
+P-5053,NOELIA GARRIDO,622-087-470,Sevilla,08/03/2025,Beauty Fair Sevilla,MOI-01,Barrier Repair Moisturiser 50ml,25.11,
+P-5054,María Gil,728 82 61 89,Sevilla,08/03/2025,Beauty Fair Sevilla,SER-01,Vitamin C Serum 30ml,31.41,true
+P-5055,Daniel López,620-086-202,Valencia,08/03/2025,Beauty Fair Sevilla,MOI-01,Barrier Repair Moisturiser 50ml,25.11,Y
+P-5056,LAURA RAMOS,,Sevilla,08/03/2025,Beauty Fair Sevilla,SPF-01,Daily Fluid SPF50 50ml,20.61,Yes
+P-5057,Noelia Garrido,,Sevilla,08/03/2025,Beauty Fair Sevilla,SPF-01,Daily Fluid SPF50 50ml,20.61,yes
+P-5058,Martina Garrido,736-766-697,Barcelona,26/04/2025,Pop-up Gràcia,KIT-01,Discovery Kit (5 minis),35.10,0
+P-5059,Pilar Cano,698409937,Barcelona,26/04/2025,Pop-up Gràcia,MSK-01,Green Clay Mask 75ml,22.41,0
+P-5060,Lucía Suárez,704-397-440,Barcelona,26/04/2025,Pop-up Gràcia,MOI-01,Barrier Repair Moisturiser 50ml,25.11,
+P-5061,Andrea Vidal,688 14 43 37,Barcelona,26/04/2025,Pop-up Gràcia,SPF-01,Daily Fluid SPF50 50ml,20.61,no
+P-5062,Nerea Núñez,0034770834098,Barcelona,26/04/2025,Pop-up Gràcia,KIT-01,Discovery Kit (5 minis),35.10,yes
+P-5063,Inés Martín,639002644,Barcelona,26/04/2025,Pop-up Gràcia,SPF-01,Daily Fluid SPF50 50ml,20.61,no
+P-5064,Alba Gutiérrez,0034741034075,Barcelona,26/04/2025,Pop-up Gràcia,SER-01,Vitamin C Serum 30ml,31.41,false
+P-5065,EVA SÁNCHEZ,697-302-165,Barcelona,26/04/2025,Pop-up Gràcia,CLN-01,Gentle Gel Cleanser 150ml,17.91,Y
+P-5066,DIEGO TORRES,+34 629 348 992,Barcelona,26/04/2025,Pop-up Gràcia,SER-01,Vitamin C Serum 30ml,31.41,false
+P-5067,Sara Herrera,0034703270873,Barcelona,26/04/2025,Pop-up Gràcia,SER-01,Vitamin C Serum 30ml,31.41,true
+P-5068,LEIRE SERRANO,735360216,Barcelona,26/04/2025,Pop-up Gràcia,MSK-01,Green Clay Mask 75ml,22.41,false
+P-5069,Lucía Calvo,(+34) 757 49 06 81,Barcelona,26/04/2025,Pop-up Gràcia,KIT-01,Discovery Kit (5 minis),35.10,true
+P-5070,Noelia Lozano,641-080-405,Madrid,26/04/2025,Pop-up Gràcia,SPF-01,Daily Fluid SPF50 50ml,20.61,N
+P-5071,diego torres,,Barcelona,26/04/2025,Pop-up Gràcia,SER-01,Vitamin C Serum 30ml,31.41,0
+P-5072,MARCOS BLANCO,+34 750 499 791,Bilbao,14/06/2025,Summer Market Bilbao,SPF-01,Daily Fluid SPF50 50ml,20.61,no
+P-5073,HUGO NAVARRO,0034612116844,Bilbao,14/06/2025,Summer Market Bilbao,MOI-01,Barrier Repair Moisturiser 50ml,25.11,yes
+P-5074,ALBA DELGADO,+34 706 613 249,Bilbao,14/06/2025,Summer Market Bilbao,KIT-01,Discovery Kit (5 minis),35.10,yes
+P-5075,Adrián Calvo,+34 717 946 432,Bilbao,14/06/2025,Summer Market Bilbao,CLN-01,Gentle Gel Cleanser 150ml,17.91,false
+P-5076,patricia alvarez,748958642,Bilbao,14/06/2025,Summer Market Bilbao,CLN-01,Gentle Gel Cleanser 150ml,17.91,1
+P-5077,Jorge Gil,716-859-690,Zaragoza,14/06/2025,Summer Market Bilbao,MSK-01,Green Clay Mask 75ml,22.41,0
+P-5078,Pablo Fernández,0034621394423,Bilbao,14/06/2025,Summer Market Bilbao,SPF-01,Daily Fluid SPF50 50ml,20.61,N
+P-5079,Rocío Suárez,0034780854048,Bilbao,14/06/2025,Summer Market Bilbao,KIT-01,Discovery Kit (5 minis),35.10,
+P-5080,Adrián García,(+34) 737 51 49 58,Bilbao,14/06/2025,Summer Market Bilbao,SER-01,Vitamin C Serum 30ml,31.41,
+P-5081, Laura  Prieto ,735189602,Bilbao,14/06/2025,Summer Market Bilbao,KIT-01,Discovery Kit (5 minis),35.10,0
+P-5082,Inés Ramos,0034707604008,Bilbao,14/06/2025,Summer Market Bilbao,CLN-01,Gentle Gel Cleanser 150ml,17.91,
+P-5083,PILAR MORALES,+34 665 061 320,Bilbao,14/06/2025,Summer Market Bilbao,MOI-01,Barrier Repair Moisturiser 50ml,25.11,false
+P-5084,PILAR MORALES,665061320,Bilbao,14/06/2025,Summer Market Bilbao,CLN-01,Gentle Gel Cleanser 150ml,17.91,no
+P-5085, Rocío  Suárez ,,Bilbao,14/06/2025,Summer Market Bilbao,SPF-01,Daily Fluid SPF50 50ml,20.61,true
+P-5086, Rocío  Alonso ,770-533-656,Madrid,18/10/2025,Pop-up Malasaña,KIT-01,Discovery Kit (5 minis),35.10,true
+P-5087,NOELIA LOZANO,0034641080405,Madrid,18/10/2025,Pop-up Malasaña,MOI-01,Barrier Repair Moisturiser 50ml,25.11,false
+P-5088,ivan castillo,0034654412117,Madrid,18/10/2025,Pop-up Malasaña,SER-01,Vitamin C Serum 30ml,31.41,false
+P-5089, Daniel  Navarro ,604 97 99 80,Madrid,18/10/2025,Pop-up Malasaña,SER-01,Vitamin C Serum 30ml,31.41,Yes
+P-5090,sofia santos,+34 678 175 958,Madrid,18/10/2025,Pop-up Malasaña,SER-02,Niacinamide 10% Serum 30ml,26.91,0
+P-5091,Ángela Suárez,667218522,Madrid,18/10/2025,Pop-up Malasaña,KIT-01,Discovery Kit (5 minis),35.10,
+P-5092,Paula Martín,707-462-096,Madrid,18/10/2025,Pop-up Malasaña,MSK-01,Green Clay Mask 75ml,22.41,0
+P-5093,Olga Cortés,+34 722 250 435,Madrid,13/12/2025,Christmas Market Chamberí,SER-02,Niacinamide 10% Serum 30ml,26.91,no
+P-5094,Andrea Castillo,0034614620325,Madrid,13/12/2025,Christmas Market Chamberí,SPF-01,Daily Fluid SPF50 50ml,20.61,true
+P-5095,Ana Herrera,790 36 34 54,Madrid,13/12/2025,Christmas Market Chamberí,KIT-01,Discovery Kit (5 minis),35.10,no
+P-5096,Beatriz Núñez,649188478,Zaragoza,13/12/2025,Christmas Market Chamberí,SER-02,Niacinamide 10% Serum 30ml,26.91,1
+P-5097, Javier  Jiménez ,0034695989322,Madrid,13/12/2025,Christmas Market Chamberí,SER-01,Vitamin C Serum 30ml,31.41,
+P-5098,Iván Castillo,(+34) 654 41 21 17,Madrid,13/12/2025,Christmas Market Chamberí,MSK-01,Green Clay Mask 75ml,22.41,N
+P-5099, Ainhoa  Ramos ,+34 624 371 441,Madrid,13/12/2025,Christmas Market Chamberí,SER-01,Vitamin C Serum 30ml,31.41,
+P-5100,pilar rodriguez,610832495,Madrid,13/12/2025,Christmas Market Chamberí,SPF-01,Daily Fluid SPF50 50ml,20.61,yes
+P-5101,ANGELA MUNOZ,625 11 72 35,Madrid,13/12/2025,Christmas Market Chamberí,MOI-01,Barrier Repair Moisturiser 50ml,25.11,1
+P-5102,Pilar Rodríguez,,Madrid,13/12/2025,Christmas Market Chamberí,MSK-01,Green Clay Mask 75ml,22.41,1
+P-5103, Andrea  Vidal ,688144337,Barcelona,21/03/2026,Pop-up Gràcia,SER-02,Niacinamide 10% Serum 30ml,26.91,no
+P-5104,SOFIA MARTINEZ,(+34) 766 12 05 59,Barcelona,21/03/2026,Pop-up Gràcia,SER-02,Niacinamide 10% Serum 30ml,26.91,N
+P-5105,IVÁN IGLESIAS,0034614313577,Barcelona,21/03/2026,Pop-up Gràcia,CLN-01,Gentle Gel Cleanser 150ml,17.91,0
+P-5106,Inés Martín,639002644,Barcelona,21/03/2026,Pop-up Gràcia,SPF-01,Daily Fluid SPF50 50ml,20.61,no
+P-5107,Alba Gutiérrez,741034075,Barcelona,21/03/2026,Pop-up Gràcia,SER-02,Niacinamide 10% Serum 30ml,26.91,0
+P-5108,laura martinez,634-399-995,Barcelona,21/03/2026,Pop-up Gràcia,MOI-01,Barrier Repair Moisturiser 50ml,25.11,0
+P-5109,Inés Navarro,(+34) 642 04 68 79,Barcelona,21/03/2026,Pop-up Gràcia,SER-01,Vitamin C Serum 30ml,31.41,
+P-5110,Elena Garrido,693655694,Barcelona,21/03/2026,Pop-up Gràcia,SER-02,Niacinamide 10% Serum 30ml,26.91,false
+P-5111,Eva García,683-522-526,Barcelona,21/03/2026,Pop-up Gràcia,ACC-01,Konjac Sponge,7.65,yes
+P-5112, Mario  Castillo ,605 97 98 04,Barcelona,21/03/2026,Pop-up Gràcia,MSK-01,Green Clay Mask 75ml,22.41,N
+P-5113,Óscar Martín,0034601025759,Barcelona,21/03/2026,Pop-up Gràcia,MSK-01,Green Clay Mask 75ml,22.41,Y
+P-5114,Lorena Gil,790704874,Barcelona,21/03/2026,Pop-up Gràcia,SER-02,Niacinamide 10% Serum 30ml,26.91,0
+P-5115,Raquel Hernández,653-250-176,Zaragoza,21/03/2026,Pop-up Gràcia,CLN-01,Gentle Gel Cleanser 150ml,17.91,N
+P-5116,Pablo Gallego,+34 752 418 959,Barcelona,21/03/2026,Pop-up Gràcia,MOI-01,Barrier Repair Moisturiser 50ml,25.11,N
+P-5117,MONICA MUNOZ,(+34) 726 81 88 12,Sevilla,21/03/2026,Pop-up Gràcia,KIT-01,Discovery Kit (5 minis),35.10,Yes
+P-5118,Andrea Núñez,717472600,Valencia,16/05/2026,Pop-up Ruzafa,SPF-01,Daily Fluid SPF50 50ml,20.61,false
+P-5119,CRISTINA MORENO,+34 690 701 478,Valencia,16/05/2026,Pop-up Ruzafa,CLN-01,Gentle Gel Cleanser 150ml,17.91,N
+P-5120,Marcos García,611 97 42 42,Valencia,16/05/2026,Pop-up Ruzafa,SER-02,Niacinamide 10% Serum 30ml,26.91,N
+P-5121,HUGO GALLEGO,737 94 07 18,Valencia,16/05/2026,Pop-up Ruzafa,KIT-01,Discovery Kit (5 minis),35.10,
+P-5122,Beatriz Gil,747633558,Valencia,16/05/2026,Pop-up Ruzafa,SPF-01,Daily Fluid SPF50 50ml,20.61,false
+P-5123,Daniel López,620086202,Valencia,16/05/2026,Pop-up Ruzafa,CLN-01,Gentle Gel Cleanser 150ml,17.91,1
+P-5124, Claudia  Calvo ,+34 673 462 520,Valencia,16/05/2026,Pop-up Ruzafa,SER-02,Niacinamide 10% Serum 30ml,26.91,Y
+P-5125,PAULA GARRIDO,0034730588296,Valencia,16/05/2026,Pop-up Ruzafa,MOI-01,Barrier Repair Moisturiser 50ml,25.11,no
+P-5126, Ainhoa  Romero ,+34 652 268 320,Valencia,16/05/2026,Pop-up Ruzafa,MSK-01,Green Clay Mask 75ml,22.41,0
+P-5127,andrea marin,0034681872226,Valencia,16/05/2026,Pop-up Ruzafa,MOI-01,Barrier Repair Moisturiser 50ml,25.11,false
+P-5128,PILAR ORTEGA,702-977-574,Málaga,20/06/2026,Beauty Fair Málaga,SER-02,Niacinamide 10% Serum 30ml,26.91,N
+P-5129,maria sanchez,+34 722 459 949,Málaga,20/06/2026,Beauty Fair Málaga,SER-01,Vitamin C Serum 30ml,31.41,true
+P-5130,daniel molina,647220362,Málaga,20/06/2026,Beauty Fair Málaga,SER-02,Niacinamide 10% Serum 30ml,26.91,Y
+P-5131,Javier Rodríguez,763462401,Málaga,20/06/2026,Beauty Fair Málaga,MSK-01,Green Clay Mask 75ml,22.41,0
+P-5132,Celia Calvo,0034648652126,Málaga,20/06/2026,Beauty Fair Málaga,SER-02,Niacinamide 10% Serum 30ml,26.91,Y
+P-5133,Nuria Sánchez,(+34) 615 46 23 74,Málaga,20/06/2026,Beauty Fair Málaga,MOI-01,Barrier Repair Moisturiser 50ml,25.11,Yes
+P-5134,Rubén Vidal,+34 707 941 756,Málaga,20/06/2026,Beauty Fair Málaga,SER-02,Niacinamide 10% Serum 30ml,26.91,0
+P-5135,hugo gallego,+34 737 940 718,Valencia,20/06/2026,Beauty Fair Málaga,KIT-01,Discovery Kit (5 minis),35.10,Y
+P-5136,nerea nunez,(+34) 770 83 40 98,Barcelona,20/06/2026,Beauty Fair Málaga,MOI-01,Barrier Repair Moisturiser 50ml,25.11,1
+P-5137,Eva Serrano,672 16 83 99,Madrid,03/10/2026,Pop-up Malasaña,CLN-01,Gentle Gel Cleanser 150ml,17.91,yes
+P-5138,Pilar Castro,602-320-930,Madrid,03/10/2026,Pop-up Malasaña,MOI-01,Barrier Repair Moisturiser 50ml,25.11,N
+P-5139,Marcos Romero,623762872,Zaragoza,03/10/2026,Pop-up Malasaña,SER-01,Vitamin C Serum 30ml,31.41,
+P-5140,jorge marin,791 80 53 50,Madrid,03/10/2026,Pop-up Malasaña,SER-02,Niacinamide 10% Serum 30ml,26.91,Y
+P-5141,Martina Pérez,(+34) 607 00 15 37,Madrid,03/10/2026,Pop-up Malasaña,MOI-01,Barrier Repair Moisturiser 50ml,25.11,
+P-5142,ivan perez,789794864,Madrid,03/10/2026,Pop-up Malasaña,SER-01,Vitamin C Serum 30ml,31.41,0
+P-5143,PILAR SÁNCHEZ,(+34) 652 71 74 38,Madrid,03/10/2026,Pop-up Malasaña,SER-01,Vitamin C Serum 30ml,31.41,
+P-5144,Ainhoa Ramos,624371441,Madrid,03/10/2026,Pop-up Malasaña,MOI-01,Barrier Repair Moisturiser 50ml,25.11,yes
+P-5145,Silvia Ruiz,,Madrid,03/10/2026,Pop-up Malasaña,MSK-01,Green Clay Mask 75ml,22.41,true
+P-5146,Pilar Castro,+34 602 320 930,Madrid,28/11/2026,Christmas Market Chamberí,SPF-01,Daily Fluid SPF50 50ml,20.61,no
+P-5147,Claudia Medina,(+34) 692 85 10 02,Madrid,28/11/2026,Christmas Market Chamberí,SER-01,Vitamin C Serum 30ml,31.41,yes
+P-5148, Daniel  Navarro ,604979980,Madrid,28/11/2026,Christmas Market Chamberí,SER-01,Vitamin C Serum 30ml,31.41,Yes
+P-5149,INÉS CASTRO,(+34) 630 96 36 27,Madrid,28/11/2026,Christmas Market Chamberí,SER-02,Niacinamide 10% Serum 30ml,26.91,
+P-5150,Claudia Calvo,0034673462520,Valencia,28/11/2026,Christmas Market Chamberí,MSK-01,Green Clay Mask 75ml,22.41,N
