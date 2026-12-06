@@ -1,12 +1,12 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
   experimental: {
     agentFeedback: true,
   },
-  cacheComponents: true,
-  partialPrefetching: true,
+  // Cache Components off: every CRM page reads live data on every request
+  // (export const dynamic = "force-dynamic" in each page).
+  cacheComponents: false,
   turbopack: {
     rules: {
       "*.css": {
