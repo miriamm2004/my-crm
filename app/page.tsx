@@ -1,69 +1,77 @@
-import Image from "next/image";
+import Link from "next/link";
+import { supabaseAdmin } from "@/lib/supabase-admin";
+import { Card, PageTitle, Stat } from "./components/ui";
+import { pct } from "@/lib/crm";
 
-export default function Home() {
+export const dynamic = "force-dynamic";
+
+export default async function Overview() {
+  const db = supabaseAdmin();
+  const stageCount = (s: string) =>
+    db.from("contact_profile").select("*", { count: "exact", head: true }).eq("lifecycle_stage", s);
+  const [sp, sc, sr, sl] = await Promise.all(["prospect", "customer", "repeat", "lapsed"].map(stageCount));
+  const [{ count: total }, { count: emailOk }, { count: rawWeb }, { count: rawPop }, { count: rawQuiz }] =
+    await Promise.all([
+      db.from("contact_profile").select("*", { count: "exact", head: true }),
+      db.from("contact_profile").select("*", { count: "exact", head: true }).eq("email_reachable", true),
+      db.from("source_web_orders").select("*", { count: "exact", head: true }),
+      db.from("source_popup_sales").select("*", { count: "exact", head: true }),
+      db.from("source_skin_quiz").select("*", { count: "exact", head: true }),
+    ]);
+  const byStage = { prospect: sp.count ?? 0, customer: sc.count ?? 0, repeat: sr.count ?? 0, lapsed: sl.count ?? 0 };
+  const rawTotal = (rawWeb ?? 0) + (rawPop ?? 0) + (rawQuiz ?? 0);
+  const people = total ?? 0;
+
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <div className="space-y-8">
+      <PageTitle
+        title="One customer, one record"
+        subtitle="Lumora Skin is a small, fictional online skincare brand from Madrid. This CRM unifies its three customer sources under one identifier minted by the CRM."
+      />
+
+      <Card title="Why Lumora needs a single source of truth">
+        <p className="max-w-3xl text-sm leading-6 text-stone-700">
+          Lumora sells serums, cleansers and sunscreen that run out every 40 to 90 days, so its whole business is the
+          second, third and fourth order. But its customers arrive through three systems that do not talk to each
+          other: the <b>web shop</b> knows emails, the <b>pop-up stands</b> at markets only take a phone number, and the
+          <b> skin quiz</b> collects emails from people who have not bought yet. Today Lumora counts{" "}
+          <b>{rawTotal.toLocaleString()}</b> &quot;customer rows&quot;, but they are really <b>{people}</b> people.
+          It cannot tell when a customer&apos;s serum is about to run out, cannot see that the woman who bought at the
+          Malasaña market is the same one who orders online, and cannot say how many people it may legally email.
+          Without that, every campaign is either a blast to everyone or a guess.
+        </p>
+      </Card>
+
+      <div className="grid grid-cols-2 gap-3 md:grid-cols-4">
+        <Stat label="Raw source rows" value={rawTotal.toLocaleString()} sub={`${rawWeb} web · ${rawPop} pop-up · ${rawQuiz} quiz`} />
+        <Stat label="Unique people" value={people} sub="after identity resolution" />
+        <Stat label="May be emailed" value={emailOk ?? 0} sub={`${pct(emailOk ?? 0, people)} of people`} />
+        <Stat label="Repeat customers" value={byStage.repeat} sub={`${pct(byStage.repeat, people)} of people`} />
+      </div>
+
+      <Card title="Lifecycle (computed from purchases, never typed in)">
+        <div className="grid grid-cols-2 gap-3 md:grid-cols-4">
+          <Stat label="Prospect" value={byStage.prospect} sub="no purchase yet" />
+          <Stat label="Customer" value={byStage.customer} sub="1 purchase, last 12 months" />
+          <Stat label="Repeat" value={byStage.repeat} sub="2+ purchases, last 12 months" />
+          <Stat label="Lapsed" value={byStage.lapsed} sub="no purchase in 12 months" />
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
+      </Card>
+
+      <div className="grid gap-4 md:grid-cols-3">
+        <Link href="/contacts" className="rounded-lg border border-stone-200 bg-white p-5 hover:border-stone-400">
+          <div className="font-semibold">Contacts →</div>
+          <p className="mt-1 text-sm text-stone-600">Search people and open one to see all three sources joined.</p>
+        </Link>
+        <Link href="/segments" className="rounded-lg border border-stone-200 bg-white p-5 hover:border-stone-400">
+          <div className="font-semibold">Segments →</div>
+          <p className="mt-1 text-sm text-stone-600">Rules with a live count. Consent is enforced on every one.</p>
+        </Link>
+        <Link href="/identity" className="rounded-lg border border-stone-200 bg-white p-5 hover:border-stone-400">
+          <div className="font-semibold">Identity rule →</div>
+          <p className="mt-1 text-sm text-stone-600">The five passes that decide when two rows are one person.</p>
+        </Link>
+      </div>
     </div>
   );
 }
